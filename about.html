@@ -179,7 +179,7 @@ section,.sec{position:absolute;left:0;width:1440px;z-index:2}
 .icard .tx p{margin:0;font:400 16px/1.45 var(--display);color:var(--ink)}
 
 /* ---------- selected work ---------- */
-.wcard{width:413px;height:498px;border-radius:19px;padding:15px 0 0 25px}
+.wcard{width:413px;height:498px;border-radius:19px;padding:15px 0 0 25px;display:block;text-decoration:none;color:inherit;cursor:pointer}
 .wcard .im{width:365px;height:369px;border-radius:10px;background:#d9d9d9}
 .wcard h3{margin:19px 0 0;width:345px;font:400 32px/1.04 var(--display);letter-spacing:-1.28px;color:#000}
 .wcard p{margin:6px 0 0;width:345px;font:400 16px/1.04 var(--display);letter-spacing:-.64px;color:#000}
@@ -446,11 +446,11 @@ section,.sec{position:absolute;left:0;width:1440px;z-index:2}
   <!-- 3. selected work -->
   <section class="s-work" id="projects" style="top:1893px;height:1284px" aria-label="Selected work">
     <h2 class="a pop" data-when="view" style="left:516.5px;top:43px;margin:0"><img class="hdr" src="assets/hand/h-work.svg" alt="Selected Work." width="407" height="57"></h2>
-    <article class="a wcard g lift pop seq" data-step="0" style="left:68.5px;top:184px"><div class="im"></div><h3>AR/VR Game Design</h3><p>Duck duck go is a AR/VR game concept for the privacy browser extension duck duck go</p></article>
-    <article class="a wcard g lift pop seq" data-step="1" style="left:513.5px;top:184px"><div class="im"></div><h3>Branding</h3><p>Suto katha is a brand for a women livelihood center in Katakhalli swapnopuron society</p></article>
-    <article class="a wcard g lift pop seq" data-step="2" style="left:958.5px;top:184px"><div class="im"></div><h3>PAWS (UI/UX)</h3><p>PAWS is a pet adoption and rescue app for people hpw see the incident happened want to report it</p></article>
-    <article class="a wcard g lift pop seq" data-step="0" style="left:291px;top:714px"><div class="im"></div><h3>Anucriti Store Design</h3><p>Anucriti is a store in Bangalore deals in high-end ethnic fashion</p></article>
-    <article class="a wcard g lift pop seq" data-step="1" style="left:736px;top:714px"><div class="im"></div><h3>AB Eng. Rebranding</h3><p>Rebranding Ab engineering exciting logo and visual language for the future.</p></article>
+    <a data-shutter href="projects/arvr-game-design.html" class="a wcard g lift pop seq" data-step="0" style="left:68.5px;top:184px"><div class="im"></div><h3>AR/VR Game Design</h3><p>Duck duck go is a AR/VR game concept for the privacy browser extension duck duck go</p></a>
+    <a data-shutter href="projects/suto-katha-branding.html" class="a wcard g lift pop seq" data-step="1" style="left:513.5px;top:184px"><div class="im"></div><h3>Branding</h3><p>Suto katha is a brand for a women livelihood center in Katakhalli swapnopuron society</p></a>
+    <a data-shutter href="projects/paws.html" class="a wcard g lift pop seq" data-step="2" style="left:958.5px;top:184px"><div class="im"></div><h3>PAWS (UI/UX)</h3><p>PAWS is a pet adoption and rescue app for people hpw see the incident happened want to report it</p></a>
+    <a data-shutter href="projects/anucriti-store-design.html" class="a wcard g lift pop seq" data-step="0" style="left:291px;top:714px"><div class="im"></div><h3>Anucriti Store Design</h3><p>Anucriti is a store in Bangalore deals in high-end ethnic fashion</p></a>
+    <a data-shutter href="projects/ab-engineering-rebranding.html" class="a wcard g lift pop seq" data-step="1" style="left:736px;top:714px"><div class="im"></div><h3>AB Eng. Rebranding</h3><p>Rebranding Ab engineering exciting logo and visual language for the future.</p></a>
   </section>
 
   <!-- 4. journey -->
@@ -487,7 +487,7 @@ section,.sec{position:absolute;left:0;width:1440px;z-index:2}
 </div>
 </div>
 
-<div id="site"><nav class="glass dock" aria-label="Sections"><a href="index.html" data-nav="top"><span class="me-ic me-ph" aria-hidden="true"></span>Home</a><a href="#top" data-nav="about" class="on">About</a><a href="#projects" data-nav="projects">Projects</a><a href="#journey" data-nav="journey">Journey</a><a href="#contact" data-nav="contact">Contact</a><a href="resume/Utkarsh_Dwivedi_Resume.pdf" target="_blank" rel="noopener" data-nav="resume" class="cta">Resume<svg class="arr" viewBox="0 0 13 13" aria-hidden="true"><path d="M12 12V1H1M1 12 12 1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></nav></div>
+<div id="site"><nav class="glass dock" aria-label="Sections"><a href="index.html" data-nav="top" data-shutter><span class="me-ic me-ph" aria-hidden="true"></span>Home</a><a href="#top" data-nav="about" class="on">About</a><a href="#projects" data-nav="projects">Projects</a><a href="#journey" data-nav="journey">Journey</a><a href="#contact" data-nav="contact">Contact</a><a href="resume/Utkarsh_Dwivedi_Resume.pdf" target="_blank" rel="noopener" data-nav="resume" class="cta">Resume<svg class="arr" viewBox="0 0 13 13" aria-hidden="true"><path d="M12 12V1H1M1 12 12 1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></nav></div>
 
 <script>
 (()=>{
@@ -634,8 +634,11 @@ phone.addEventListener('change',()=>{layout();phoneMode();kick()});
 layout();phoneMode();
 
 /* start: open the hero, draw the line through it */
+/* arriving at a section (e.g. back from a project): be there before the shutter lifts */
+const jumpTo=location.hash.length>1&&document.getElementById(location.hash.slice(1));
+if(jumpTo){history.scrollRestoration='manual';scrollTo(0,jumpTo.getBoundingClientRect().top+scrollY-16);boost=true}
 const start=()=>shutterUp(()=>{requestAnimationFrame(()=>{started=true;hero.classList.add('go');document.querySelectorAll('.pol').forEach((p,i)=>setTimeout(()=>p.classList.add('in'),reduce?0:300+i*450));floor=720;kick();
-  if(location.hash&&location.hash.length>1)setTimeout(()=>go(location.hash.slice(1)),reduce?0:600)})});
+  if(jumpTo){boost=true;kick();spyDock()}})});
 (document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(start);
 })();
 </script>

@@ -521,6 +521,7 @@ body,body *{font-family:"UHN","Helvetica Neue",Helvetica,Arial,sans-serif!import
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 </style>
 <link rel="stylesheet" href="shutter.css">
+<script>try{if(sessionStorage.getItem('udShutter')){sessionStorage.removeItem('udShutter');document.documentElement.classList.add('arrive')}}catch(_){}</script>
 </head>
 <body>
 <script src="shutter.js" data-logo="images/about-page/logo.png"></script>
@@ -915,5 +916,6 @@ document.querySelectorAll('nav.dock').forEach(d=>{
 });
 })();</script>
 
+<script>window.shutterUp&&shutterUp();</script>
 </body>
 </html>

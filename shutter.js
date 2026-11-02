@@ -25,5 +25,12 @@ window.shutterUp=then=>{
     {duration:1500,delay:350,fill:'both'});
   a.onfinish=()=>{el.classList.remove('on');then&&then()};
 };
+/* any link marked data-shutter closes the shutter first, and the next page opens it */
+document.addEventListener('click',e=>{
+  const a=e.target.closest&&e.target.closest('a[data-shutter]');
+  if(!a||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||a.target==='_blank'||el.classList.contains('on'))return;
+  e.preventDefault();try{sessionStorage.setItem('udShutter','1')}catch(_){}
+  window.shutterDown(()=>{location.href=a.href});
+});
 addEventListener('pageshow',e=>{if(e.persisted){el.classList.remove('on');door().getAnimations().forEach(a=>a.cancel())}});
 })();

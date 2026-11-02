@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AB Eng. Rebranding | u.design</title>
+<meta name="description" content="Rebranding Ab engineering exciting logo and visual language for the future.">
+<link rel="icon" type="image/png" href="../images/about-page/logo.png">
+<link rel="stylesheet" href="../dock.css">
+<link rel="stylesheet" href="../shutter.css">
+<link rel="preload" as="image" href="../images/about-page/logo.png">
+<script>try{if(sessionStorage.getItem('udShutter')){sessionStorage.removeItem('udShutter');document.documentElement.classList.add('arrive')}}catch(_){}</script>
+<style>
+@font-face{font-family:"UHN";src:local("Helvetica Neue Bold"),local("HelveticaNeue-Bold"),local("Helvetica Bold"),local("Helvetica-Bold"),local("Arial Bold");font-weight:600 900}
+@font-face{font-family:"UHN";src:local("Helvetica Neue"),local("HelveticaNeue"),local("Helvetica"),local("Arial");font-weight:100 599}
+:root{--ink:#121212;--ink-2:#4a4a47;--yellow:#ffcb05;--coral:#d1421a;--paper:#fbfbf9;
+  --display:"UHN","Helvetica Neue",Helvetica,Arial,sans-serif;--calm:cubic-bezier(.16,1,.3,1);--out:cubic-bezier(.22,1,.36,1);--ease:cubic-bezier(.2,.8,.2,1);--yellow:#ffcb05}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.5 var(--display);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+/* the same paper as the About page: FigJam dots, warm grain */
+.dots{position:fixed;inset:0;z-index:-2;background:var(--paper)}
+.dots::before{content:"";position:absolute;inset:0;background:url(../assets/paper-dots.jpg) 0 0/719px auto repeat;opacity:.45}
+.bg{position:fixed;inset:0}
+.grain{top:0;bottom:0;z-index:0;pointer-events:none;mix-blend-mode:multiply;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .52 0 0 0 0 .46 0 0 0 0 .36 0 0 0 .11 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E") 0 0/320px 320px}
+.grain::after{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008 .03' numOctaves='2' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .6 0 0 0 0 .55 0 0 0 0 .45 0 0 0 .08 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E") 0 0/900px 900px}
+.grain{z-index:-1}
+.g{position:relative;isolation:isolate;border:0;
+  background:linear-gradient(160deg,rgba(255,255,255,.16) 0%,rgba(232,240,255,.10) 50%,rgba(196,214,255,.12) 100%);
+  -webkit-backdrop-filter:blur(20px) saturate(185%);backdrop-filter:blur(20px) saturate(185%);
+  box-shadow:0 2px 3px rgba(20,24,40,.10),0 10px 20px -6px rgba(20,30,80,.20),0 34px 64px -22px rgba(40,70,170,.38),
+    inset 0 2px 2px rgba(255,255,255,.95),inset 0 -2px 3px rgba(255,255,255,.45),inset 0 0 36px rgba(255,255,255,.5),inset 0 -14px 28px -10px rgba(120,155,255,.25)}
+.g::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:2px;pointer-events:none;z-index:2;
+  background:linear-gradient(150deg,#fff 0%,rgba(255,255,255,.45) 35%,rgba(150,180,255,.75) 72%,#fff 100%);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+.a.g{position:absolute}
+.g.lift{box-shadow:0 2px 3px rgba(20,24,40,.12),0 8px 14px -4px rgba(20,30,80,.20),0 22px 40px -14px rgba(40,70,170,.40),
+    inset 0 2px 2px rgba(255,255,255,.95),inset 0 -2px 3px rgba(255,255,255,.45),inset 0 0 24px rgba(255,255,255,.5),inset 0 -10px 20px -8px rgba(120,155,255,.25)}
+.g::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:1;
+  background:radial-gradient(120% 70% at 30% 0%,rgba(255,255,255,.55) 0%,rgba(255,255,255,0) 55%),linear-gradient(180deg,rgba(255,255,255,.22),rgba(255,255,255,0) 30%)}
+.wrap{width:min(1180px,calc(100% - 32px));margin:0 auto}
+
+/* project header */
+.hero{padding:clamp(96px,14vh,150px) 0 clamp(40px,6vh,64px);text-align:center}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;height:38px;padding:0 18px;border-radius:34px;font:700 13px/1 var(--display);letter-spacing:.08em;text-transform:uppercase}
+.eyebrow b{color:var(--coral)}
+h1{margin:26px auto 0;max-width:16ch;font:700 clamp(42px,6.2vw,80px)/1.02 var(--display);letter-spacing:-.04em}
+h1 span{background:linear-gradient(transparent 58%,var(--yellow) 58% 92%,transparent 92%);padding:0 .04em}
+.lead{margin:22px auto 0;max-width:46ch;font:400 clamp(17px,1.5vw,20px)/1.5 var(--display);color:var(--ink-2)}
+
+/* image frames waiting for real photos */
+.frame{border-radius:24px;padding:14px}
+.slot{position:relative;border-radius:14px;background:#d9d9d9;display:grid;place-items:center;overflow:hidden}
+.slot small{font:700 12px/1 var(--display);letter-spacing:.08em;text-transform:uppercase;color:#8a8a86}
+.cover .slot{aspect-ratio:16/9}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:32px}
+.grid2 .slot{aspect-ratio:4/3}
+.story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px;margin-top:clamp(64px,10vh,110px);align-items:start}
+.story h2{margin:0;font:700 clamp(28px,3vw,42px)/1.05 var(--display);letter-spacing:-.035em}
+.story p{margin:0;font:400 18px/1.6 var(--display);color:var(--ink-2);max-width:60ch}
+.story .note{display:inline-block;margin-top:14px;font:700 12px/1 var(--display);letter-spacing:.08em;text-transform:uppercase;color:#8a8a86}
+
+/* back section: a sheet of grid paper torn over the page */
+.back{position:relative;margin-top:clamp(90px,14vh,150px);padding:clamp(90px,12vh,130px) 0 clamp(150px,20vh,190px);background:#f3f0e9 url(../assets/paper-grid.jpg) 0 0/720px auto repeat}
+.back::before{content:"";position:absolute;left:0;right:0;top:-40px;height:84px;
+  background:url(../assets/torn-top.png) 0 0/702px auto repeat-x,url(../assets/torn-top.png) 351px 4px/702px auto repeat-x;
+  filter:drop-shadow(0 -3px 2px rgba(60,45,25,.10)) drop-shadow(0 -10px 14px rgba(60,45,25,.10))}
+.back-card{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:clamp(26px,4vw,44px) clamp(26px,4vw,52px);border-radius:28px;text-decoration:none;
+  transition:translate .6s var(--calm),box-shadow .6s var(--calm)}
+.back-card .k{font:700 13px/1 var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
+.back-card .t{display:flex;align-items:center;gap:16px;margin-top:14px;font:700 clamp(30px,4vw,54px)/1 var(--display);letter-spacing:-.04em}
+.back-card .t img{height:clamp(40px,4.4vw,57px);width:auto}
+.back-card .arw{flex:none;width:clamp(64px,6vw,84px);height:clamp(64px,6vw,84px);border-radius:50%;display:grid;place-items:center;background:var(--ink);color:#fff;
+  box-shadow:0 10px 20px -6px rgba(0,0,0,.35);transition:translate .6s var(--calm)}
+.back-card .arw svg{width:42%;height:42%}
+@media (hover:hover){.back-card:hover{translate:0 -6px}.back-card:hover .arw{translate:-6px 0}}
+.back-card:active{scale:.985;transition-duration:.12s}
+.back-card:focus-visible{outline:2px solid var(--coral);outline-offset:6px}
+.fine{margin-top:28px;text-align:center;font:400 13px/1 var(--display);color:var(--ink-2)}
+
+/* calm reveal, after the shutter */
+.js .rv{opacity:0;transform:translateY(28px) scale(.98);transition:opacity .8s ease-out var(--dl,0s),transform 1.1s var(--calm) var(--dl,0s)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}}
+@media (max-width:767px){
+  .grid2,.story{grid-template-columns:1fr;gap:20px}
+  .frame{padding:10px;border-radius:20px}
+  .back-card{flex-direction:row}
+  .back-card{padding:22px 20px;gap:14px}
+  .back-card .t img{height:26px}
+  .back-card .arw{width:52px;height:52px}
+}
+</style>
+</head>
+<body>
+<script src="../shutter.js" data-logo="../images/about-page/logo.png"></script>
+<div class="dots" aria-hidden="true"></div>
+<div class="bg grain" aria-hidden="true"></div>
+
+<main>
+  <header class="hero wrap">
+    <span class="eyebrow g rv">Selected Work <b>05</b></span>
+    <h1 class="rv" style="--dl:.12s">AB Eng. <span>Rebranding</span></h1>
+    <p class="lead rv" style="--dl:.24s">Rebranding Ab engineering exciting logo and visual language for the future.</p>
+  </header>
+
+  <section class="wrap" aria-label="Project images">
+    <div class="frame cover g lift rv" style="--dl:.36s"><div class="slot"><small>Cover image coming soon</small></div></div>
+    <div class="story rv">
+      <h2>The project</h2>
+      <div><p>Rebranding Ab engineering exciting logo and visual language for the future.</p><span class="note">Full write-up coming soon</span></div>
+    </div>
+    <div class="grid2">
+      <div class="frame g lift rv"><div class="slot"><small>Image coming soon</small></div></div>
+      <div class="frame g lift rv" style="--dl:.15s"><div class="slot"><small>Image coming soon</small></div></div>
+    </div>
+  </section>
+
+  <section class="back" id="back" aria-label="Back">
+    <div class="wrap">
+      <a class="back-card g lift rv" href="../about.html#projects" data-shutter>
+        <span><span class="k">Back to</span><span class="t"><img src="../assets/hand/h-work.svg" alt="Selected Work." style="aspect-ratio:407/57"></span></span>
+        <span class="arw" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 12H5M11 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+      <p class="fine">© 2026 Utkarsh Dwivedi · u.design</p>
+    </div>
+  </section>
+</main>
+
+<div id="site"><nav class="glass dock" aria-label="Sections"><a href="../index.html" data-nav="top" data-shutter><span class="me-ic me-ph" aria-hidden="true"></span>Home</a><a href="../about.html" data-nav="about" data-shutter>About</a><a href="../about.html#projects" data-nav="projects" class="on" data-shutter>Projects</a><a href="../about.html#journey" data-nav="journey" data-shutter>Journey</a><a href="#back" data-nav="contact">Contact</a><a href="../resume/Utkarsh_Dwivedi_Resume.pdf" target="_blank" rel="noopener" data-nav="resume" class="cta">Resume<svg class="arr" viewBox="0 0 13 13" aria-hidden="true"><path d="M12 12V1H1M1 12 12 1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></nav></div>
+
+<script>
+(()=>{
+document.documentElement.classList.add('js');
+const items=[...document.querySelectorAll('.rv')];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+/* nothing moves until the shutter has rolled up */
+(window.shutterUp||(f=>f()))(()=>items.forEach(el=>io.observe(el)));
+})();
+</script>
+<script>(()=>{/* dock: a glass pill follows hover and settles on the current item (unchanged from the live site) */
+document.querySelectorAll('nav.dock').forEach(d=>{
+  const ind=document.createElement('span');ind.className='dock-ind';ind.setAttribute('aria-hidden','true');d.prepend(ind);
+  const cur=()=>d.querySelector('a.on:not(.cta)')||d.querySelector('a[aria-current="page"]');
+  const move=a=>{d.querySelectorAll("a").forEach(x=>x.classList.toggle("at",x===a));if(!a){ind.style.opacity=0;return;}ind.style.opacity=1;ind.style.width=a.offsetWidth+'px';ind.style.transform=`translate(${a.offsetLeft}px,-50%)`;};
+  ind.style.transition='none';move(cur());void ind.offsetWidth;ind.style.transition='';
+  d.addEventListener('pointerover',e=>{const a=e.target.closest('a');if(a&&!a.classList.contains('cta'))move(a);});
+  d.addEventListener('pointerleave',()=>move(cur()));
+  d.addEventListener('focusin',e=>{const a=e.target.closest('a');if(a&&!a.classList.contains('cta'))move(a);});
+  d.addEventListener('focusout',()=>move(cur()));
+  addEventListener('resize',()=>move(cur()));
+  d.dockMove=()=>move(cur());
+});
+})();</script>
+</body>
+</html>
