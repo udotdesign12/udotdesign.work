@@ -3,30 +3,155 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Branding | u.design</title>
-<meta name="description" content="Suto katha is a brand for a women livelihood center in Katakhalli swapnopuron society">
+<title>Suto Katha · Branding | u.design</title>
+<meta name="description" content="Suto Katha: brand identity, packaging and field training for a women's kantha collective in the Sundarbans, West Bengal. A craft branding and social impact project by Utkarsh Dwivedi.">
+<meta property="og:title" content="Suto Katha · Branding | u.design">
+<meta property="og:description" content="One story, one thread. A brand for the women kantha artisans of Craft Studio, Swapnopuron NGO.">
+<meta property="og:image" content="https://udotdesign.me/projects/suto-katha/card.jpg">
 <link rel="icon" type="image/png" href="../images/about-page/logo.png">
 <link rel="stylesheet" href="../dock.css">
 <link rel="stylesheet" href="../shutter.css">
-<link rel="preload" as="image" href="../images/about-page/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Prata&display=swap">
+<link rel="preload" as="image" href="suto-katha/hero.jpg">
 <script>try{if(sessionStorage.getItem('udShutter')){sessionStorage.removeItem('udShutter');document.documentElement.classList.add('arrive')}}catch(_){}</script>
 <style>
 @font-face{font-family:"UHN";src:local("Helvetica Neue Bold"),local("HelveticaNeue-Bold"),local("Helvetica Bold"),local("Helvetica-Bold"),local("Arial Bold");font-weight:600 900}
 @font-face{font-family:"UHN";src:local("Helvetica Neue"),local("HelveticaNeue"),local("Helvetica"),local("Arial");font-weight:100 599}
-:root{--ink:#121212;--ink-2:#4a4a47;--yellow:#ffcb05;--coral:#d1421a;--paper:#fbfbf9;
-  --display:"UHN","Helvetica Neue",Helvetica,Arial,sans-serif;--calm:cubic-bezier(.16,1,.3,1);--out:cubic-bezier(.22,1,.36,1);--ease:cubic-bezier(.2,.8,.2,1);--yellow:#ffcb05}
+:root{--ink:#121212;--ink-2:#4a4a47;--red:#9e1528;--gold:#d1a054;--stal:#f3f1ed;--paper:#fbfbf9;--coral:#d1421a;
+  --serif:"Prata",Georgia,"Times New Roman",serif;--sans:"Montserrat",Arial,sans-serif;--display:"UHN","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --calm:cubic-bezier(.16,1,.3,1)}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.5 var(--display);-webkit-font-smoothing:antialiased;overflow-x:hidden}
-img{display:block;max-width:100%}
+body{margin:0;background:#fff;color:var(--ink);font:400 16px/1.3 var(--sans);letter-spacing:-.02em;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
 a{color:inherit}
-/* the same paper as the About page: FigJam dots, warm grain */
-.dots{position:fixed;inset:0;z-index:-2;background:var(--paper)}
-.dots::before{content:"";position:absolute;inset:0;background:url(../assets/paper-dots.jpg) 0 0/719px auto repeat;opacity:.45}
-.bg{position:fixed;inset:0}
-.grain{top:0;bottom:0;z-index:0;pointer-events:none;mix-blend-mode:multiply;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .52 0 0 0 0 .46 0 0 0 0 .36 0 0 0 .11 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E") 0 0/320px 320px}
-.grain::after{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008 .03' numOctaves='2' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .6 0 0 0 0 .55 0 0 0 0 .45 0 0 0 .08 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E") 0 0/900px 900px}
-.grain{z-index:-1}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{width:min(1280px,calc(100% - 32px));margin:0 auto}
+.bleed{width:100%;object-fit:cover}
+.mt{margin-top:clamp(64px,9vw,128px)}
+.mt-s{margin-top:clamp(40px,5vw,72px)}
+
+/* headings: Prata in brand red, centred */
+.hd{max-width:846px;margin-left:auto;margin-right:auto;text-align:center;padding:0 16px}
+.hd h2{margin:0;font:400 clamp(33px,3.9vw,56px)/1.05 var(--serif);letter-spacing:-.04em;color:var(--red)}
+.hd .sub{margin:clamp(20px,2.5vw,36px) 0 0;font:400 clamp(20px,2.2vw,32px)/1.3 var(--serif);letter-spacing:-.02em;color:var(--red)}
+.hd p{margin:clamp(20px,2.5vw,36px) 0 0;font:400 clamp(15px,1.1vw,16px)/1.4 var(--sans);letter-spacing:-.02em;color:var(--ink)}
+.hd p.serif{font:400 clamp(16px,1.25vw,18px)/1.45 var(--serif);color:var(--red);letter-spacing:0}
+.on-dark h2,.on-dark .sub,.on-dark p{color:var(--stal)}
+.lede{max-width:846px;margin-left:auto;margin-right:auto;padding:0 16px;text-align:center;font:400 clamp(15px,1.1vw,16px)/1.45 var(--sans)}
+.cap{font:400 15px/1.4 var(--sans);color:var(--ink);text-align:center}
+.muted{color:#8a8a86;font-size:14px}
+
+/* hero */
+.hero{position:relative}
+.hero img{width:100%;height:clamp(420px,40vw,576px);object-fit:cover}
+.meta{display:flex;flex-direction:column;gap:clamp(28px,4vw,56px);padding-top:clamp(40px,5vw,64px)}
+.nid{width:clamp(220px,24vw,339px)}
+.tags{display:flex;flex-wrap:wrap;gap:12px 16px;justify-content:space-between;margin:0;padding:0;list-style:none}
+.tags li{padding:9px 22px;border:1.5px dashed var(--red);border-radius:40px;font:400 15px/1 var(--sans);color:var(--ink);letter-spacing:-.01em;white-space:nowrap}
+
+/* blocks */
+.center{margin-left:auto;margin-right:auto}
+.timeline-d{width:100%}
+.timeline-m{display:none}
+.grid-proc{display:grid;grid-template-columns:repeat(6,1fr);gap:48px 40px;max-width:1280px;margin:0 auto;padding:0 16px}
+.grid-proc figure{margin:0;grid-column:span 2;display:flex;flex-direction:column;align-items:center;gap:20px}
+.grid-proc figure:nth-child(4){grid-column:2 / span 2}
+.grid-proc figure:nth-child(5){grid-column:4 / span 2}
+.grid-proc img{max-height:300px;width:auto}
+.grid-proc figcaption{max-width:260px}
+.divider{height:34px;background:url(suto-katha/divider.png) 0 0/1436px 34px repeat-x}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;text-align:center}
+.stats b{display:block;font:400 clamp(30px,2.8vw,40px)/1.1 var(--serif);color:var(--red);letter-spacing:-.02em}
+.stats span{display:block;margin:16px auto 0;max-width:230px;font:400 15px/1.35 var(--sans)}
+
+.band{background:var(--red);color:var(--stal);padding:clamp(64px,7vw,96px) 0}
+.strip{margin-top:clamp(40px,5vw,64px);overflow-x:auto;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.strip img{width:100%;min-width:900px}
+
+table.sellers{width:100%;border-collapse:collapse;font:400 15px/1.35 var(--sans)}
+.sellers th{font:400 11px/1 var(--serif);letter-spacing:.08em;text-transform:uppercase;color:var(--red);text-align:left;padding:0 16px 12px 0;border-bottom:1.5px solid var(--ink)}
+.sellers td{padding:16px 16px 16px 0;border-bottom:1px solid #e4e1da;vertical-align:top}
+.sellers td:first-child{font:400 16px/1.3 var(--serif);color:var(--ink)}
+.map{background:var(--red)}
+.map .scroll{overflow-x:auto;scrollbar-width:none}
+.map .scroll::-webkit-scrollbar{display:none}
+.map img{width:100%;min-width:760px}
+.map .hint{display:none}
+
+.vm{max-width:846px;margin-left:auto;margin-right:auto;text-align:center;padding:0 16px}
+.vm h3{margin:0;font:400 clamp(24px,2.2vw,32px)/1.2 var(--serif);color:var(--red);letter-spacing:-.02em}
+.vm p{margin:10px 0 28px;font:400 15px/1.5 var(--sans)}
+
+.duo{position:relative;background:#6e0e1c url(suto-katha/duobg.jpg) center/cover;color:var(--stal);padding:clamp(72px,8vw,110px) 16px;text-align:center}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;max-width:1280px;margin:0 auto}
+.pillars h3{margin:0;font:400 clamp(24px,2.2vw,32px)/1.2 var(--serif);letter-spacing:-.02em}
+.pillars p{margin:20px auto 0;max-width:340px;font:400 15px/1.4 var(--sans);opacity:.85}
+.duo .rooted{margin:clamp(56px,6vw,90px) 0 0;font:400 clamp(22px,2.2vw,32px)/1.2 var(--serif)}
+.duo .wm{width:min(820px,86%);margin:24px auto 0}
+.tagline{margin:clamp(28px,3vw,44px) 0 0;font:300 clamp(13px,1.1vw,16px)/1 var(--sans);letter-spacing:.42em;text-transform:uppercase}
+
+.fin{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;align-items:start;text-align:center}
+.fin figure{margin:0}
+.fin figure.win{margin-top:-72px}
+.fin h3{margin:28px 0 0;font:400 clamp(22px,2vw,30px)/1.2 var(--serif);color:var(--red);letter-spacing:-.02em}
+.fin p{margin:16px auto 0;max-width:340px;font:400 15px/1.45 var(--sans);color:var(--ink-2)}
+
+.palette-m,.type-m{display:none}
+
+.row2{display:grid;grid-template-columns:760fr 480fr;gap:40px}
+.row2 .col{display:grid;gap:20px}
+.row2 img,.row3 img,.row4 img{width:100%;height:100%;object-fit:cover}
+.row3{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.row4{display:grid;grid-template-columns:repeat(4,1fr);gap:40px}
+.ratio-43{aspect-ratio:400/380}
+.arch{border-radius:50% 50% 0 0/28% 28% 0 0;overflow:hidden;background:var(--stal);aspect-ratio:393/563;display:flex;align-items:flex-end;justify-content:center}
+.arch img{width:100%;height:100%;object-fit:cover}
+.arch.cut img{object-fit:contain;height:88%}
+.archcap{margin-top:20px}
+
+.launch{position:relative;background:#7a0f1f url(suto-katha/launchbg.jpg) center/cover;padding:clamp(80px,9vw,150px) 0;color:var(--stal)}
+.launch .goals{margin:clamp(40px,5vw,72px) 0 0;text-align:center;font:300 15px/1 var(--sans);letter-spacing:.3em}
+.camps{position:relative;max-width:1280px;margin:0 auto;padding:0 16px}
+.camp{display:grid;grid-template-columns:620fr 600fr;gap:60px;align-items:center}
+.camp + .camp{margin-top:120px}
+.camp.r{grid-template-columns:600fr 620fr}
+.camp.r figure{order:2}
+.camp figure{margin:0;position:relative;z-index:1}
+.camp img{width:100%;aspect-ratio:620/360;object-fit:cover}
+.camp .k{font:600 13px/1 var(--sans);letter-spacing:.14em;color:var(--red);text-transform:uppercase}
+.camp h3{margin:16px 0 0;font:400 clamp(28px,2.8vw,40px)/1.1 var(--serif);color:var(--red);letter-spacing:-.03em}
+.camp p{margin:16px 0 0;max-width:520px;font:400 16px/1.45 var(--sans)}
+.thread{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+
+.days{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;text-align:center}
+.days b{display:block;font:400 clamp(36px,3.8vw,54px)/1.05 var(--serif);color:var(--red);letter-spacing:-.04em}
+.days i{display:block;margin-top:12px;font:400 clamp(18px,1.7vw,24px)/1.3 var(--serif);font-style:normal;color:var(--red)}
+.days span{display:block;margin:14px auto 0;max-width:330px;font:400 15px/1.4 var(--sans)}
+.hands{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;text-align:center}
+.hands figure{margin:0}
+.hands img{width:100%;aspect-ratio:394/520;object-fit:cover;border-radius:50% 50% 0 0/38% 38% 0 0}
+.hands h3{margin:20px 0 0;font:400 clamp(24px,2.2vw,32px)/1.15 var(--serif);color:var(--red)}
+.hands p{margin:8px 0 0;font:400 15px/1.3 var(--sans)}
+.quote{max-width:1000px;margin:0 auto;padding:0 16px;text-align:center}
+.quote q{display:block;font:400 clamp(26px,2.9vw,42px)/1.15 var(--serif);color:var(--red);letter-spacing:-.03em;quotes:"\201C" "\201D"}
+.quote span{display:block;margin-top:24px;font:400 15px/1 var(--sans)}
+.learn{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;text-align:center}
+.learn h3{margin:0;font:400 clamp(24px,2.2vw,32px)/1.15 var(--serif);color:var(--red);letter-spacing:-.025em}
+.learn p{margin:20px auto 0;max-width:340px;font:400 15px/1.4 var(--sans)}
+
+.closing{position:relative;background:#222 url(suto-katha/p01.jpg) center/cover;color:#fbfbf9;text-align:center;padding:clamp(110px,13vw,190px) 16px}
+.closing::before{content:"";position:absolute;inset:0;background:rgba(18,18,18,.62)}
+.closing > *{position:relative}
+.closing .lk{width:min(600px,78%);margin:0 auto}
+.closing .line{max-width:900px;margin:clamp(32px,3.5vw,48px) auto 0;font:400 clamp(22px,2.2vw,32px)/1.3 var(--serif);letter-spacing:-.02em}
+.credits{text-align:center;font:400 14px/1.7 var(--sans);color:var(--ink-2);padding:56px 16px 0}
+
+/* site chrome: back card (unchanged from other project pages) */
 .g{position:relative;isolation:isolate;border:0;
   background:linear-gradient(160deg,rgba(255,255,255,.16) 0%,rgba(232,240,255,.10) 50%,rgba(196,214,255,.12) 100%);
   -webkit-backdrop-filter:blur(20px) saturate(185%);backdrop-filter:blur(20px) saturate(185%);
@@ -35,42 +160,17 @@ a{color:inherit}
 .g::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:2px;pointer-events:none;z-index:2;
   background:linear-gradient(150deg,#fff 0%,rgba(255,255,255,.45) 35%,rgba(150,180,255,.75) 72%,#fff 100%);
   -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
-.a.g{position:absolute}
-.g.lift{box-shadow:0 2px 3px rgba(20,24,40,.12),0 8px 14px -4px rgba(20,30,80,.20),0 22px 40px -14px rgba(40,70,170,.40),
-    inset 0 2px 2px rgba(255,255,255,.95),inset 0 -2px 3px rgba(255,255,255,.45),inset 0 0 24px rgba(255,255,255,.5),inset 0 -10px 20px -8px rgba(120,155,255,.25)}
 .g::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:1;
   background:radial-gradient(120% 70% at 30% 0%,rgba(255,255,255,.55) 0%,rgba(255,255,255,0) 55%),linear-gradient(180deg,rgba(255,255,255,.22),rgba(255,255,255,0) 30%)}
-.wrap{width:min(1180px,calc(100% - 32px));margin:0 auto}
-
-/* project header */
-.hero{padding:clamp(96px,14vh,150px) 0 clamp(40px,6vh,64px);text-align:center}
-.eyebrow{display:inline-flex;align-items:center;gap:10px;height:38px;padding:0 18px;border-radius:34px;font:700 13px/1 var(--display);letter-spacing:.08em;text-transform:uppercase}
-.eyebrow b{color:var(--coral)}
-h1{margin:26px auto 0;max-width:16ch;font:700 clamp(42px,6.2vw,80px)/1.02 var(--display);letter-spacing:-.04em}
-h1 span{background:linear-gradient(transparent 58%,var(--yellow) 58% 92%,transparent 92%);padding:0 .04em}
-.lead{margin:22px auto 0;max-width:46ch;font:400 clamp(17px,1.5vw,20px)/1.5 var(--display);color:var(--ink-2)}
-
-/* image frames waiting for real photos */
-.frame{border-radius:24px;padding:14px}
-.slot{position:relative;border-radius:14px;background:#d9d9d9;display:grid;place-items:center;overflow:hidden}
-.slot small{font:700 12px/1 var(--display);letter-spacing:.08em;text-transform:uppercase;color:#8a8a86}
-.cover .slot{aspect-ratio:16/9}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:32px}
-.grid2 .slot{aspect-ratio:4/3}
-.story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px;margin-top:clamp(64px,10vh,110px);align-items:start}
-.story h2{margin:0;font:700 clamp(28px,3vw,42px)/1.05 var(--display);letter-spacing:-.035em}
-.story p{margin:0;font:400 18px/1.6 var(--display);color:var(--ink-2);max-width:60ch}
-.story .note{display:inline-block;margin-top:14px;font:700 12px/1 var(--display);letter-spacing:.08em;text-transform:uppercase;color:#8a8a86}
-
-/* back section: a sheet of grid paper torn over the page */
-.back{position:relative;margin-top:clamp(90px,14vh,150px);padding:clamp(90px,12vh,130px) 0 clamp(150px,20vh,190px);background:#f3f0e9 url(../assets/paper-grid.jpg) 0 0/720px auto repeat}
+.back{position:relative;margin-top:clamp(90px,12vh,140px);padding:clamp(90px,12vh,130px) 0 clamp(150px,20vh,190px);background:#f3f0e9 url(../assets/paper-grid.jpg) 0 0/720px auto repeat;font-family:var(--display);letter-spacing:0}
 .back::before{content:"";position:absolute;left:0;right:0;top:-40px;height:84px;
   background:url(../assets/torn-top.png) 0 0/702px auto repeat-x,url(../assets/torn-top.png) 351px 4px/702px auto repeat-x;
   filter:drop-shadow(0 -3px 2px rgba(60,45,25,.10)) drop-shadow(0 -10px 14px rgba(60,45,25,.10))}
-.back-card{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:clamp(26px,4vw,44px) clamp(26px,4vw,52px);border-radius:28px;text-decoration:none;
+.back-wrap{width:min(1180px,calc(100% - 32px));margin:0 auto}
+.back-card{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:clamp(26px,4vw,44px) clamp(26px,4vw,52px);border-radius:28px;text-decoration:none;color:var(--ink);
   transition:translate .6s var(--calm),box-shadow .6s var(--calm)}
-.back-card .k{font:700 13px/1 var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
-.back-card .t{display:flex;align-items:center;gap:16px;margin-top:14px;font:700 clamp(30px,4vw,54px)/1 var(--display);letter-spacing:-.04em}
+.back-card .k{display:block;font:700 13px/1 var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
+.back-card .t{display:flex;align-items:center;gap:16px;margin-top:14px}
 .back-card .t img{height:clamp(40px,4.4vw,57px);width:auto}
 .back-card .arw{flex:none;width:clamp(64px,6vw,84px);height:clamp(64px,6vw,84px);border-radius:50%;display:grid;place-items:center;background:var(--ink);color:#fff;
   box-shadow:0 10px 20px -6px rgba(0,0,0,.35);transition:translate .6s var(--calm)}
@@ -81,13 +181,45 @@ h1 span{background:linear-gradient(transparent 58%,var(--yellow) 58% 92%,transpa
 .fine{margin-top:28px;text-align:center;font:400 13px/1 var(--display);color:var(--ink-2)}
 
 /* calm reveal, after the shutter */
-.js .rv{opacity:0;transform:translateY(28px) scale(.98);transition:opacity .8s ease-out var(--dl,0s),transform 1.1s var(--calm) var(--dl,0s)}
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .8s ease-out var(--dl,0s),transform 1.1s var(--calm) var(--dl,0s)}
 .js .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}}
+
+/* phone */
 @media (max-width:767px){
-  .grid2,.story{grid-template-columns:1fr;gap:20px}
-  .frame{padding:10px;border-radius:20px}
-  .back-card{flex-direction:row}
+  .hero img{height:auto;aspect-ratio:1440/576}
+  .meta{align-items:center;text-align:center}
+  .tags{justify-content:center;gap:10px}
+  .tags li{padding:8px 16px;font-size:13px}
+  .timeline-d{display:none}
+  .timeline-m{display:grid;gap:8px;max-width:340px;margin:0 auto}
+  .grid-proc{grid-template-columns:1fr;gap:40px}
+  .grid-proc figure,.grid-proc figure:nth-child(4),.grid-proc figure:nth-child(5){grid-column:auto}
+  .grid-proc img{max-height:240px}
+  .stats{grid-template-columns:1fr 1fr;gap:36px 16px}
+  .sellers thead{display:none}
+  .sellers tr{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:14px 0;border-bottom:1px solid #e4e1da}
+  .sellers td{padding:0;border:0;font-size:13px}
+  .sellers td:first-child{font-size:20px;color:var(--red)}
+  .sellers td:nth-child(3){grid-row:1;grid-column:2;font-weight:600;align-self:center}
+  .sellers td:nth-child(2),.sellers td:nth-child(4){grid-column:1 / -1}
+  .map .hint{display:block;text-align:center;color:var(--stal);font:400 12px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;padding:0 0 16px}
+  .pillars{grid-template-columns:1fr;gap:36px}
+  .fin{grid-template-columns:1fr;gap:48px}
+  .fin figure.win{margin-top:0;order:-1}
+  .palette-d,.type-d{display:none}
+  .palette-m{display:grid;gap:28px;justify-items:center}
+  .palette-m img{width:min(300px,82%)}
+  .type-m{display:grid;gap:24px}
+  .row2,.row3,.row4{grid-template-columns:1fr;gap:16px}
+  .row4{grid-template-columns:1fr 1fr}
+  .row3.arches{gap:36px}
+  .camp,.camp.r{grid-template-columns:1fr;gap:24px}
+  .camp.r figure{order:0}
+  .camp + .camp{margin-top:64px}
+  .thread{display:none}
+  .days,.hands,.learn{grid-template-columns:1fr;gap:44px}
+  .hands img{max-width:300px;margin:0 auto}
   .back-card{padding:22px 20px;gap:14px}
   .back-card .t img{height:26px}
   .back-card .arw{width:52px;height:52px}
@@ -96,31 +228,280 @@ h1 span{background:linear-gradient(transparent 58%,var(--yellow) 58% 92%,transpa
 </head>
 <body>
 <script src="../shutter.js" data-logo="../images/about-page/logo.png"></script>
-<div class="dots" aria-hidden="true"></div>
-<div class="bg grain" aria-hidden="true"></div>
 
 <main>
-  <header class="hero wrap">
-    <span class="eyebrow g rv">Selected Work <b>02</b></span>
-    <h1 class="rv" style="--dl:.12s"><span>Branding</span></h1>
-    <p class="lead rv" style="--dl:.24s">Suto katha is a brand for a women livelihood center in Katakhalli swapnopuron society</p>
+  <!-- hero -->
+  <header class="hero">
+    <h1 class="vh">Suto Katha: one story, one thread</h1>
+    <img src="suto-katha/hero.jpg" width="1440" height="576" alt="The Suto Katha logo and the line One story · One thread over a hand-stitched kantha in a hoop" fetchpriority="high">
   </header>
 
-  <section class="wrap" aria-label="Project images">
-    <div class="frame cover g lift rv" style="--dl:.36s"><div class="slot"><small>Cover image coming soon</small></div></div>
-    <div class="story rv">
-      <h2>The project</h2>
-      <div><p>Suto katha is a brand for a women livelihood center in Katakhalli swapnopuron society</p><span class="note">Full write-up coming soon</span></div>
-    </div>
-    <div class="grid2">
-      <div class="frame g lift rv"><div class="slot"><small>Image coming soon</small></div></div>
-      <div class="frame g lift rv" style="--dl:.15s"><div class="slot"><small>Image coming soon</small></div></div>
-    </div>
+  <section class="wrap meta" aria-label="Project details">
+    <img class="nid rv" src="suto-katha/nid.png" width="339" height="48" alt="National Institute of Design">
+    <ul class="tags rv" style="--dl:.1s">
+      <li>Visual Identity</li><li>Experiential Design</li><li>Field Research</li><li>Packaging Design</li><li>Brand Strategy</li><li>Sustainable Design</li>
+    </ul>
   </section>
 
+  <img class="bleed mt-s rv" src="suto-katha/group1.jpg" width="1440" height="499" loading="lazy" decoding="async" alt="Women of Craft Studio stitching kantha together on the floor" style="height:clamp(240px,35vw,499px)">
+
+  <p class="lede mt-s rv">Suto Katha is a brand for the women artisans of Craft Studio, the livelihood arm of Swapnopuron NGO in the Sundarbans, West Bengal. Suto means thread and katha means story. The brand turns kantha, Bengal’s centuries-old running stitch, from an unnamed folk craft into “ordinary luxury” that carries its maker’s story. I built the name, identity, packaging and launch campaigns. Then I spent three days in Hingalganj teaching the women to photograph, film and sell their own work.</p>
+
+  <!-- the thread -->
+  <img class="center mt rv" src="suto-katha/illus1.jpg" width="630" height="420" loading="lazy" decoding="async" alt="Ink illustration of a Bengali woman stitching a kantha by a window" style="width:min(630px,88%)">
+  <div class="hd mt-s rv">
+    <h2>Born from worn-out sarees</h2>
+    <p class="sub">saris → quilts</p>
+    <p>Kantha began as thrift. Women in rural Bengal layered worn-out saris and bound them with a running stitch, turning what was thrown away into quilts, wraps and heirlooms.</p>
+  </div>
+  <figure class="mt-s rv" style="margin-left:0;margin-right:0">
+    <img class="timeline-d" src="suto-katha/timeline.jpg" width="1440" height="560" loading="lazy" decoding="async" alt="A red thread joins three green Kolkata windows, each framing a scene from kantha’s history">
+    <div class="timeline-m">
+      <img src="suto-katha/tl1.jpg" width="400" height="560" loading="lazy" decoding="async" alt="Kantha appears in Krishnadas Kaviraj’s Chaitanya Charitamrita">
+      <img src="suto-katha/tl2.jpg" width="400" height="560" loading="lazy" decoding="async" alt="Worn saris layered and stitched into quilts, wraps and covers">
+      <img src="suto-katha/tl3.jpg" width="400" height="560" loading="lazy" decoding="async" alt="Pratima Devi brings kantha into Tagore’s Visva-Bharati">
+    </div>
+    <figcaption class="vh">Kantha appears in Krishnadas Kaviraj’s Chaitanya Charitamrita. Worn saris layered and stitched into quilts, wraps and covers. Pratima Devi brings kantha into Tagore’s Visva-Bharati.</figcaption>
+  </figure>
+
+  <!-- the craft -->
+  <div class="hd mt rv">
+    <h2>One stitch, five centuries.</h2>
+    <p class="sub">the running stitch</p>
+    <p>Kantha is a running stitch, layered and repeated until cloth becomes texture. It has been made in Bengal’s homes for centuries, by women, for the people they loved.</p>
+  </div>
+  <div class="grid-proc mt-s">
+    <figure class="rv"><img src="suto-katha/proc1.jpg" width="414" height="276" loading="lazy" decoding="async" alt=""><figcaption class="cap">Old saris are stacked, three to seven deep.</figcaption></figure>
+    <figure class="rv" style="--dl:.1s"><img src="suto-katha/proc2.jpg" width="323" height="295" loading="lazy" decoding="async" alt=""><figcaption class="cap">A motif is drawn onto the top layer.</figcaption></figure>
+    <figure class="rv" style="--dl:.2s"><img src="suto-katha/proc3.jpg" width="411" height="274" loading="lazy" decoding="async" alt=""><figcaption class="cap">The shape is sewn in a fine running stitch.</figcaption></figure>
+    <figure class="rv"><img src="suto-katha/proc4.jpg" width="411" height="274" loading="lazy" decoding="async" alt=""><figcaption class="cap">Rows of stitches ripple across the whole cloth.</figcaption></figure>
+    <figure class="rv" style="--dl:.1s"><img src="suto-katha/proc5.jpg" width="411" height="274" loading="lazy" decoding="async" alt=""><figcaption class="cap">Borders are stitched, then the piece is washed.</figcaption></figure>
+  </div>
+  <div class="divider mt" aria-hidden="true"></div>
+
+  <!-- the people -->
+  <div class="hd mt-s rv">
+    <h2>Master stitchers of Sundarbans, unnamed</h2>
+    <p class="serif">Kantha is still bought as “folk craft”: cheap, generic, interchangeable. The brief was to give the women a name buyers remember, and the tools to sell it themselves.</p>
+    <p>Craft Studio is the livelihood arm of Swapnopuron NGO. Its women are master stitchers, but their work leaves the village through middlemen, unnamed.</p>
+  </div>
+  <img class="bleed mt-s rv" src="suto-katha/group2.jpg" width="1440" height="702" loading="lazy" decoding="async" alt="The women of Craft Studio holding up their work" style="height:clamp(280px,48vw,702px)">
+  <div class="wrap stats mt-s rv">
+    <div><b>150+</b><span>women artisans working in Kantha and Batik</span></div>
+    <div><b>₹ 2k–3k</b><span>earned by the artisan for one intricate saree</span></div>
+    <div><b>1 Month+</b><span>of daily stitching for that one saree</span></div>
+    <div><b>₹ 8k–10k</b><span>average monthly income in a kantha cluster</span></div>
+  </div>
+
+  <!-- the problem -->
+  <section class="band mt">
+    <div class="hd on-dark rv">
+      <h2>Recognised, Still unnamed</h2>
+      <p class="sub">The market gap</p>
+      <p>Nakshi kantha has carried a GI tag since 2008, yet the women who stitch it still earn a fraction of what it sells for. Their work reaches buyers through middlemen, under other people’s labels.</p>
+    </div>
+    <div class="strip rv"><img src="suto-katha/strip.jpg" width="1440" height="267" loading="lazy" decoding="async" alt="Seven photographs of the artisans at work in Craft Studio"></div>
+  </section>
+
+  <!-- the market -->
+  <div class="hd mt rv">
+    <h2>Everywhere online. Nowhere a name.</h2>
+    <p>Search “kantha stole” and you find it everywhere: marketplaces, government stores, design brands. I compared six sellers on price and on what the listing tells you about who made it.</p>
+  </div>
+  <div class="wrap mt-s rv" style="max-width:1160px">
+    <table class="sellers">
+      <thead><tr><th>Seller</th><th>Type</th><th>Example price</th><th>What the listing says</th></tr></thead>
+      <tbody>
+        <tr><td>Amazon.in</td><td>Marketplace</td><td>₹999</td><td>“Kantha stitch detail”: a feature, not a maker</td></tr>
+        <tr><td>Tribes India</td><td>Government store</td><td>₹1,320 (MRP ₹2,200)</td><td>“Handwoven kantha work stole”</td></tr>
+        <tr><td>Jaypore (Tata CliQ)</td><td>Design-led brand</td><td>₹1,990</td><td>A printed “kantha” stole: the look, without the stitch</td></tr>
+        <tr><td>iTokri</td><td>Curated craft store</td><td>₹1,490</td><td>“Hand-embroidered by women artisans in Bengal”</td></tr>
+        <tr><td>Fabindia</td><td>National brand</td><td>₹3,499</td><td>“Natural silk kantha stole”: fabric first</td></tr>
+        <tr><td>Etsy</td><td>Global marketplace</td><td>US$135</td><td>“Bengal artisan wrap”: a region, no name</td></tr>
+      </tbody>
+    </table>
+    <p class="muted" style="margin-top:16px">Prices as shown in search listings on each site, checked November 2026.</p>
+  </div>
+  <section class="map mt-s" aria-label="Positioning map">
+    <div class="scroll"><img src="suto-katha/map.jpg" width="1440" height="1097" loading="lazy" decoding="async" alt="Positioning map: price against craft story. Amazon, Tribes India and Jaypore sit at low price and listing only; iTokri, Etsy and Fabindia in the middle; Suto Katha alone at premium with a full craft story."></div>
+    <p class="hint">Swipe to see the map →</p>
+  </section>
+
+  <!-- the idea -->
+  <div class="hd mt rv">
+    <h2>“The most powerful luxury is one you can feel.”</h2>
+    <p>Ordinary luxury means taking what others discard and, through the sheer intention of the artisan’s hand, turning it into something quiet, versatile and lasting.</p>
+  </div>
+  <div class="vm mt-s rv">
+    <h3>Vision</h3><p>to be the definitive voice for West Bengal’s needlework.</p>
+    <h3>Mission</h3><p>to weave a seamless dialogue between the person and the fabric, so heritage becomes an everyday uniform of quiet elegance.</p>
+  </div>
+  <img class="center mt-s rv" src="suto-katha/illus2.jpg" width="1017" height="678" loading="lazy" decoding="async" alt="Ink illustration of five women stitching one kantha together beside the Sundarbans" style="width:min(1017px,92%)">
+
+  <!-- the character -->
+  <div class="hd mt-s rv">
+    <h2>Quiet, rooted, made by hand.</h2>
+    <p class="sub">creator · sage · caregiver</p>
+  </div>
+  <section class="duo mt-s">
+    <div class="pillars">
+      <div class="rv"><h3>Authenticity</h3><p>Told by the women who make it, in their own words and language.</p></div>
+      <div class="rv" style="--dl:.1s"><h3>Structural storytelling</h3><p>Every stitch is a line in a story: density, direction, rhythm.</p></div>
+      <div class="rv" style="--dl:.2s"><h3>Sustainable luxury</h3><p>Upcycled cloth, handmade paper, nothing wasted. Luxury by intention.</p></div>
+    </div>
+    <p class="rooted rv">Rooted in Sundarbans</p>
+    <img class="wm rv" src="suto-katha/wordmark.png" width="820" height="137" loading="lazy" decoding="async" alt="Suto Katha">
+    <p class="tagline rv">One story · One thread</p>
+  </section>
+
+  <!-- the making -->
+  <div class="hd mt rv">
+    <h2>One wall, three pillars, one name.</h2>
+    <p class="sub">stitch by thread</p>
+  </div>
+  <img class="center mt-s rv" src="suto-katha/brain.jpg" width="1337" height="874" loading="lazy" decoding="async" alt="The brainstorm wall around the word kantha, and sticky notes of name ideas" style="width:min(1337px,94%)">
+
+  <!-- the mark -->
+  <div class="hd mt rv">
+    <h2>One thread, one bloom.</h2>
+    <p class="sub">stitch by thread</p>
+  </div>
+  <div class="wrap fin mt rv" style="padding-top:40px">
+    <figure><img src="suto-katha/fin1.jpg" width="413" height="248" loading="lazy" decoding="async" alt="Finalist logo: The natural flow"><h3>The natural flow</h3><p>A spiral inside the tensioning disc. Elegant, but it read as a generic swirl and lost the cloth.</p></figure>
+    <figure class="win"><img src="suto-katha/fin2.jpg" width="413" height="249" loading="lazy" decoding="async" alt="Chosen logo: Stitch by thread"><h3>Stitch by thread</h3><p>Built only from running stitches, so the women can stitch the logo themselves. It holds at any size and repeats as a pattern.</p></figure>
+    <figure><img src="suto-katha/fin3.jpg" width="413" height="248" loading="lazy" decoding="async" alt="Finalist logo: The leaf of Sundarbans"><h3>The leaf of Sundarbans</h3><p>Rooted in place, but it spoke of nature, not of the needle.</p></figure>
+  </div>
+
+  <!-- moodboard -->
+  <div class="hd mt rv">
+    <h2>MOODBOARD</h2>
+    <p class="sub">Crafted in Bengal</p>
+  </div>
+  <img class="center mt-s rv" src="suto-katha/mood.jpg" width="1200" height="920" loading="lazy" decoding="async" alt="Moodboard of North Kolkata houses, yellow taxis, Durga Puja and the Hooghly" style="width:min(1200px,94%)">
+
+  <!-- the system -->
+  <div class="hd mt rv">
+    <h2>Colours of Kolkata, Puja and the delta.</h2>
+    <p class="sub">Kolkata · Puja · the delta</p>
+  </div>
+  <img class="palette-d center mt-s rv" src="suto-katha/palette.jpg" width="1281" height="1180" loading="lazy" decoding="async" alt="Palette: Sindoor, Equestrian Red #9E1528; Sona, Honey Gold #D1A054; Mati, Stalactite #F3F1ED" style="width:min(1281px,92%)">
+  <div class="palette-m mt-s">
+    <img src="suto-katha/pal1.jpg" width="394" height="1180" loading="lazy" decoding="async" alt="Heritage: Sindoor, Equestrian Red #9E1528">
+    <img src="suto-katha/pal2.jpg" width="395" height="1180" loading="lazy" decoding="async" alt="Culture: Sona, Honey Gold #D1A054">
+    <img src="suto-katha/pal3.jpg" width="394" height="1180" loading="lazy" decoding="async" alt="History: Mati, Stalactite #F3F1ED">
+  </div>
+  <img class="type-d center mt rv" src="suto-katha/type.jpg" width="1280" height="460" loading="lazy" decoding="async" alt="Typography: Erotique Bold for display, Montserrat Light for text" style="width:min(1280px,92%)">
+  <div class="type-m mt">
+    <img src="suto-katha/type1.jpg" width="600" height="460" loading="lazy" decoding="async" alt="Erotique Bold, for wordmark, headlines and packaging">
+    <img src="suto-katha/type2.jpg" width="600" height="460" loading="lazy" decoding="async" alt="Montserrat Light, for captions, body and labels">
+  </div>
+
+  <!-- in hand -->
+  <section class="band mt">
+    <div class="hd on-dark rv">
+      <h2>Felt first, seen second.</h2>
+      <p class="sub">handmade paper</p>
+      <p>Packaging had one rule: it should be felt before it is seen. Handmade paper, kraft board and a red seal of the mark, materials found in any Bengali household.</p>
+    </div>
+    <div class="wrap row3 mt-s rv">
+      <img class="ratio-43" src="suto-katha/pksketch.jpg" decoding="async" alt="Hand sketches of the packaging structure">
+      <img class="ratio-43" src="suto-katha/dieline.jpg" decoding="async" alt="Kraft dielines with the Suto Katha mark">
+      <img class="ratio-43" src="suto-katha/paper2.jpg" decoding="async" alt="Handmade paper samples">
+    </div>
+  </section>
+  <img class="center mt rv" src="suto-katha/ill_pack.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="Ink illustration of a woman placing a folded kantha into a handmade paper box" style="width:min(720px,90%)">
+  <div class="wrap row2 mt-s rv">
+    <img src="suto-katha/pkfinal.jpg" decoding="async" alt="The final kraft box with a red stitched seal" style="aspect-ratio:760/560">
+    <div class="col"><img src="suto-katha/pkred.jpg" decoding="async" alt="Red handmade paper sleeve with the cut-out mark" style="aspect-ratio:480/270"><img src="suto-katha/pkside.jpg" decoding="async" alt="The box opened from the side" style="aspect-ratio:480/270"></div>
+  </div>
+  <p class="lede mt-s rv">Sketched by hand, cut as dielines and tested in paper until the box opened like a folded kantha, revealing the stitch from the inside out.</p>
+
+  <!-- in the world -->
+  <div class="hd mt rv">
+    <h2>From shopfront to feed.</h2>
+    <p class="sub">concept mockups</p>
+    <p>Where the brand meets people: a shop sign, a coaster, a business card, a product label and an Instagram feed, imagined for the launch.</p>
+  </div>
+  <div class="wrap row2 mt-s rv">
+    <img src="suto-katha/store.jpg" decoding="async" alt="Concept mockup of a Suto Katha shopfront" style="aspect-ratio:760/560">
+    <div class="col"><img src="suto-katha/coaster.jpg" decoding="async" alt="Embroidered coaster with the mark" style="aspect-ratio:480/270"><img src="suto-katha/cards.jpg" decoding="async" alt="Embossed business cards" style="aspect-ratio:480/270"></div>
+  </div>
+  <div class="wrap row3 arches mt rv">
+    <figure style="margin:0"><div class="arch cut"><img src="suto-katha/stoleA.png" decoding="async" alt="A kantha stole on a dress form"></div><p class="cap archcap">Kantha stole</p></figure>
+    <figure style="margin:0"><div class="arch cut"><img src="suto-katha/modelA.png" decoding="async" alt="A woman wearing a kantha stole"></div><p class="cap archcap">Worn, not displayed</p></figure>
+    <figure style="margin:0"><div class="arch"><img src="suto-katha/label.jpg" decoding="async" alt="Woven Suto Katha product label"></div><p class="cap archcap">Product label</p></figure>
+  </div>
+  <div class="wrap row4 mt rv">
+    <img src="suto-katha/insta.jpg" decoding="async" alt="Instagram profile mockup" style="aspect-ratio:290/387;object-fit:contain;background:#fff">
+    <img src="suto-katha/post1.jpg" decoding="async" alt="Instagram post: What you see, they feel" style="aspect-ratio:290/387">
+    <img src="suto-katha/post2.jpg" decoding="async" alt="Instagram post: Touch is the new vision" style="aspect-ratio:290/387">
+    <img src="suto-katha/post3.jpg" decoding="async" alt="Instagram post: A craft that cares" style="aspect-ratio:290/387">
+  </div>
+  <img class="bleed mt rv" src="suto-katha/billboard.jpg" width="1440" height="640" loading="lazy" decoding="async" alt="Billboard concept: Craft with feel" style="height:clamp(240px,44vw,640px)">
+
+  <!-- the launch -->
+  <section class="launch mt">
+    <div class="hd on-dark rv">
+      <h2>Not a sale. An installation.</h2>
+      <p class="sub">pratisthapana</p>
+      <p>“Every thread is a connection between the artisan’s history and the wearer’s future.” Four ideas to launch Suto Katha as an experience, not a product drop.</p>
+    </div>
+    <p class="goals rv">EDUCATE · EXPERIENCE · EMPOWER</p>
+  </section>
+  <div class="camps mt" id="camps">
+    <svg class="thread" aria-hidden="true" preserveAspectRatio="none"><path fill="none" stroke="#9e1528" stroke-width="6" stroke-dasharray="26 20" stroke-linecap="round"/></svg>
+    <article class="camp rv"><figure><img src="suto-katha/whisper.jpg" decoding="async" alt="Mailers with a fabric swatch and a card reading Kantha ki katha"></figure><div><p class="k">Campaign 01 · Tease</p><h3>The Whisper</h3><p>Blank linen billboards in five cities with no brand name, only “12,500 stitches. Coming soon.” A QR code opens a 60-second ASMR film of a needle through cloth.</p></div></article>
+    <article class="camp r rv"><figure><img src="suto-katha/wall.jpg" decoding="async" alt="A traveller walking past a stitched digital wall in an airport"></figure><div><p class="k">Campaign 02 · Intercept</p><h3>River of Thread</h3><p>In airports and malls, a motion-reactive Digital Selai Wall stitches a nakshi pattern as people walk past. The Artisan Diaries run as twelve unscripted stories, one per woman.</p></div></article>
+    <article class="camp rv"><figure><img src="suto-katha/tunnel.jpg" decoding="async" alt="A tunnel of amber hanging threads"></figure><div><p class="k">Campaign 03 · Launch night</p><h3>The Thread Story</h3><p>Eight master artisans stitch on a circular stage while guests walk through 10,000 amber-lit hanging threads: the inside of a kantha, made spatial.</p></div></article>
+    <article class="camp r rv"><figure><img src="suto-katha/blind.jpg" decoding="async" alt="A blindfolded woman stitching by touch"></figure><div><p class="k">Campaign 04 · Programme</p><h3>Seen Through Touch</h3><p>Visitors meet the scarf blindfolded first and see it second, reversing the usual order. Taglines in print and raised texture: “Crafted by Feel.”</p></div></article>
+  </div>
+  <p class="muted mt-s" style="text-align:center;padding:0 16px">Campaigns 01–04 are proposed concepts, shown with visualisations.</p>
+
+  <!-- on the ground -->
+  <div class="hd mt rv">
+    <h2>Branding that pays the maker.</h2>
+    <p class="sub">Digital Didi</p>
+    <p>A brand doesn’t change who gets paid. So in June 2026 I went to Hingalganj and ran a three-day workshop, teaching the women to photograph, film, post and sell their own work. Sessions ran in Bengali and Hindi.</p>
+  </div>
+  <img class="center mt-s rv" src="suto-katha/ill_didi.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="Ink illustration of one woman filming another’s kantha on a phone" style="width:min(720px,90%)">
+  <img class="bleed mt rv" src="suto-katha/p03.jpg" decoding="async" alt="Artisans painting a large batik cloth during the workshop" style="height:clamp(260px,44vw,640px)">
+  <div class="wrap days mt rv">
+    <div><b>Day 1</b><i>~10 women</i><span>Personal branding, Instagram and WhatsApp Business set up, first posts live.</span></div>
+    <div><b>Day 2</b><i>4–5 women</i><span>Product photos edited in VN, filming the craft, uploads to Google Drive.</span></div>
+    <div><b>Day 3</b><i>10–15 women</i><span>Reels that show the process, a posting workflow, and the ‘Digital Didi’ WhatsApp group.</span></div>
+  </div>
+  <div class="hd mt rv"><p class="sub" style="margin:0">Meet the hands</p></div>
+  <div class="wrap hands mt-s rv">
+    <figure><img src="suto-katha/p08.jpg" decoding="async" alt="A kantha artisan at a sewing machine"><h3>[Artisan name]</h3><p>Kantha artisan, Craft Studio</p></figure>
+    <figure><img src="suto-katha/p06.jpg" decoding="async" alt="A kantha artisan laying out a white quilt"><h3>[Artisan name]</h3><p>Kantha artisan, Craft Studio</p></figure>
+    <figure><img src="suto-katha/p02.jpg" decoding="async" alt="A batik artisan painting wax on cloth"><h3>[Artisan name]</h3><p>Batik artisan, Craft Studio</p></figure>
+  </div>
+  <p class="muted mt-s" style="text-align:center">Names to be added with each artisan’s consent.</p>
+  <blockquote class="quote mt rv" style="margin-left:auto;margin-right:auto"><q>Several of the women were naturals on camera, the moment they started showing their craft.</q><span>— from my field report</span></blockquote>
+
+  <!-- what I learned -->
+  <div class="hd mt rv">
+    <h2>A brand is a livelihood tool.</h2>
+    <p class="sub">reflection</p>
+  </div>
+  <div class="wrap learn mt-s rv">
+    <div><h3>Design with the makers</h3><p>In the workshop the women filmed, edited and posted their own work. The brand only works if they can run it.</p></div>
+    <div><h3>Logos don’t pay people</h3><p>A name matters only if it reaches buyers. The workshop mattered as much as the identity.</p></div>
+    <div><h3>Real beats rendered</h3><p>My own field photos tell this story better than any mockup I made.</p></div>
+  </div>
+  <div class="divider mt" aria-hidden="true"></div>
+
+  <!-- closing -->
+  <section class="closing mt-s">
+    <img class="lk rv" src="suto-katha/lockW.png" decoding="async" alt="Suto Katha">
+    <p class="tagline rv">One story · One thread</p>
+    <p class="line rv">A name the women own, a system they can run, and a story that travels with every piece.</p>
+  </section>
+  <p class="credits">Brand, strategy &amp; workshop · Utkarsh Dwivedi<br>With the women of Craft Studio, Swapnopuron NGO · National Institute of Design, 2026</p>
+
   <section class="back" id="back" aria-label="Back">
-    <div class="wrap">
-      <a class="back-card g lift rv" href="../about.html#projects" data-shutter>
+    <div class="back-wrap">
+      <a class="back-card g rv" href="../about.html#projects" data-shutter>
         <span><span class="k">Back to</span><span class="t"><img src="../assets/hand/h-work.svg" alt="Selected Work." style="aspect-ratio:407/57"></span></span>
         <span class="arw" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 12H5M11 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
       </a>
@@ -138,6 +519,14 @@ const items=[...document.querySelectorAll('.rv')];
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
 /* nothing moves until the shutter has rolled up */
 (window.shutterUp||(f=>f()))(()=>items.forEach(el=>io.observe(el)));
+/* the dashed thread joins the four campaign images */
+const box=document.getElementById('camps'),svg=box.querySelector('.thread'),path=svg.querySelector('path');
+const draw=()=>{if(getComputedStyle(svg).display==='none')return;const b=box.getBoundingClientRect();svg.setAttribute('viewBox',`0 0 ${b.width} ${b.height}`);
+  const pts=[...box.querySelectorAll('.camp figure')].map(f=>{const r=f.getBoundingClientRect();return[r.left-b.left+r.width/2,r.top-b.top+r.height/2]});
+  let d=`M${pts[0][0]} ${Math.max(0,pts[0][1]-220)} L${pts[0][0]} ${pts[0][1]}`;
+  for(let i=1;i<pts.length;i++){const[a,c]=pts[i-1],[e,f]=pts[i];const m=(f-c)/2;d+=` C${a} ${c+m} ${e} ${f-m} ${e} ${f}`}
+  path.setAttribute('d',d)};
+addEventListener('load',draw);addEventListener('resize',draw);draw();
 })();
 </script>
 <script>(()=>{/* dock: a glass pill follows hover and settles on the current item (unchanged from the live site) */
