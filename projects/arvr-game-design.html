@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>AR/VR Game Design | u.design</title>
-<meta name="description" content="Duck duck go is a AR/VR game concept for the privacy browser extension duck duck go">
+<title>Tracker Hunt — AR Game Case Study | u.design</title>
+<meta name="description" content="Tracker Hunt: a UI/UX case study for an AR game and pop-up kiosk that makes invisible online trackers visible. A student concept for DuckDuckGo by Utkarsh Dwivedi.">
 <link rel="icon" type="image/png" href="../images/about-page/logo.png">
 <link rel="stylesheet" href="../dock.css">
 <link rel="stylesheet" href="../shutter.css">
@@ -62,6 +62,15 @@ h1 span{background:linear-gradient(transparent 58%,var(--yellow) 58% 92%,transpa
 .story p{margin:0;font:400 18px/1.6 var(--display);color:var(--ink-2);max-width:60ch}
 .story .note{display:inline-block;margin-top:14px;font:700 12px/1 var(--display);letter-spacing:.08em;text-transform:uppercase;color:#8a8a86}
 
+
+/* case study: the Figma sections, stacked as one page */
+.case{width:min(1440px,calc(100% - 32px));margin:0 auto}
+.case .frame{padding:14px}
+.case .sheet{position:relative;z-index:3;border-radius:14px;overflow:hidden;background:#fff}
+.case .sheet img{width:100%;height:auto}
+.case .tip{margin:14px 0 0;text-align:center;font:400 13px/1.4 var(--display);color:var(--ink-2)}
+@media (min-width:768px){.case .tip{display:none}}
+
 /* back section: a sheet of grid paper torn over the page */
 .back{position:relative;margin-top:clamp(90px,14vh,150px);padding:clamp(90px,12vh,130px) 0 clamp(150px,20vh,190px);background:#f3f0e9 url(../assets/paper-grid.jpg) 0 0/720px auto repeat}
 .back::before{content:"";position:absolute;left:0;right:0;top:-40px;height:84px;
@@ -102,20 +111,39 @@ h1 span{background:linear-gradient(transparent 58%,var(--yellow) 58% 92%,transpa
 <main>
   <header class="hero wrap">
     <span class="eyebrow g rv">Selected Work <b>01</b></span>
-    <h1 class="rv" style="--dl:.12s">AR/VR Game <span>Design</span></h1>
-    <p class="lead rv" style="--dl:.24s">Duck duck go is a AR/VR game concept for the privacy browser extension duck duck go</p>
+    <h1 class="rv" style="--dl:.12s">Tracker <span>Hunt</span></h1>
+    <p class="lead rv" style="--dl:.24s">An AR game and pop-up kiosk that makes invisible online trackers visible. A UI/UX case study and student concept for DuckDuckGo.</p>
   </header>
 
-  <section class="wrap" aria-label="Project images">
-    <div class="frame cover g lift rv" style="--dl:.36s"><div class="slot"><small>Cover image coming soon</small></div></div>
-    <div class="story rv">
-      <h2>The project</h2>
-      <div><p>Duck duck go is a AR/VR game concept for the privacy browser extension duck duck go</p><span class="note">Full write-up coming soon</span></div>
+  <section class="case" aria-label="Case study">
+    <div class="frame g lift rv" style="--dl:.36s">
+      <div class="sheet">
+        <img src="../images/projects/tracker-hunt/01-cover.webp" width="1920" height="1440" alt="Cover: UI/UX case study, Tracker Hunt, with phone mockups of the game" decoding="async">
+        <img src="../images/projects/tracker-hunt/02-what-is.webp" width="1920" height="1388" alt="What is Tracker Hunt: an AR game where online trackers become Pip, a creature you catch in your room" decoding="async">
+        <img src="../images/projects/tracker-hunt/03-role.webp" width="1920" height="1440" alt="Role: researcher, designer and prototyper, with 10 storyboard frames, 7 hi-fi screens, 2 characters and 3 Android builds" loading="lazy" decoding="async">
+        <img src="../images/projects/tracker-hunt/04-process.webp" width="1920" height="1440" alt="Design process: discover, define, ideate, design and test" loading="lazy" decoding="async">
+        <img src="../images/projects/tracker-hunt/05-research.webp" width="1920" height="1440" alt="Research objective, with Pew Research figures: 79% are concerned about company data use, 67% understand little about it" loading="lazy" decoding="async">
+        <img src="../images/projects/tracker-hunt/06-brand-audit.webp" width="1920" height="1440" alt="Brand audit of DuckDuckGo: no tracking, unpersonalised results, contextual ads, built-in protection" loading="lazy" decoding="async">
+        <img src="../images/projects/tracker-hunt/07-problem.webp" width="1920" height="1410" alt="Problem statement, how-might-we question and four success criteria" loading="lazy" decoding="async">
+        <img src="../images/projects/tracker-hunt/08-persona.webp" width="1920" height="1440" alt="Proto-persona: Aarav, 21, a college student in Bengaluru" loading="lazy" decoding="async">
+        <img src="../images/projects/tracker-hunt/09-journey.webp" width="1920" height="1440" alt="Kiosk journey map from notice to download, with an emotion curve" loading="lazy" decoding="async">
+        <img src="../images/projects/tracker-hunt/10-mechanic.webp" width="1920" height="1440" alt="Core mechanic: speed times turn frequency equals a constant, shown as a trade-off curve and three movement modes" loading="lazy" decoding="async">
+        <img src="../images/projects/tracker-hunt/11-storyboard.webp" width="1920" height="1440" alt="Ten-frame storyboard of the experience" loading="lazy" decoding="async">
+        <img src="../images/projects/tracker-hunt/12-user-flow.webp" width="1920" height="1440" alt="User flow with camera-permission and round-over decisions and recovery paths" loading="lazy" decoding="async">
+        <img src="../images/projects/tracker-hunt/13-hud-rules.webp" width="1920" height="1382" alt="HUD rules: thumb zones, a clear centre, glow controls, a large fire button, the safe area" loading="lazy" decoding="async">
+        <img src="../images/projects/tracker-hunt/14-visual-system.webp" width="1920" height="1440" alt="Visual system: DuckDuckGo and game colours, type and UI components" loading="lazy" decoding="async">
+        <img src="../images/projects/tracker-hunt/15-characters.webp" width="1920" height="1440" alt="Characters: the duck guide and Pip the tracker" loading="lazy" decoding="async">
+        <img src="../images/projects/tracker-hunt/16-reveal.webp" width="1920" height="1440" alt="Act 1, the reveal: browser protection off and on, then the tracker-detected screen" loading="lazy" decoding="async">
+        <img src="../images/projects/tracker-hunt/17-hunt.webp" width="1920" height="1440" alt="Act 2, the hunt: annotated game screen with ammo, fire, score, speed slider, reticle and speed state" loading="lazy" decoding="async">
+        <img src="../images/projects/tracker-hunt/18-feedback.webp" width="1920" height="1440" alt="Act 3, feedback: hit, reload, results and privacy debrief screens" loading="lazy" decoding="async">
+        <img src="../images/projects/tracker-hunt/19-mockups.webp" width="1920" height="1440" alt="Phone mockups of all game screens" loading="lazy" decoding="async">
+        <img src="../images/projects/tracker-hunt/20-kiosk.webp" width="1920" height="1440" alt="Pop-up kiosk: see, play, learn, download" loading="lazy" decoding="async">
+        <img src="../images/projects/tracker-hunt/21-build.webp" width="1920" height="1440" alt="Build and prototype: Blender to Unity pipeline and game architecture" loading="lazy" decoding="async">
+        <img src="../images/projects/tracker-hunt/22-reflection.webp" width="1920" height="1414" alt="Learnings and next steps" loading="lazy" decoding="async">
+        <img src="../images/projects/tracker-hunt/23-thank-you.webp" width="1920" height="1440" alt="Thank you" loading="lazy" decoding="async">
+      </div>
     </div>
-    <div class="grid2">
-      <div class="frame g lift rv"><div class="slot"><small>Image coming soon</small></div></div>
-      <div class="frame g lift rv" style="--dl:.15s"><div class="slot"><small>Image coming soon</small></div></div>
-    </div>
+    <p class="tip">Pinch to zoom in on details.</p>
   </section>
 
   <section class="back" id="back" aria-label="Back">
