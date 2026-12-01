@@ -109,9 +109,8 @@ h1 span{background:linear-gradient(transparent 58%,var(--yellow) 58% 92%,transpa
 /* ---------- prototype: the real Figma screens and taps, played in a phone ---------- */
 .proto{padding:clamp(56px,8vw,110px) 0 0}
 .proto .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(28px,5vw,72px);align-items:center}
-.pp-k{display:inline-block;font:700 12px/1 var(--display);letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin:0 0 14px}
-.proto h2{margin:0;font:700 clamp(34px,4.4vw,54px)/1.02 var(--display);letter-spacing:-.04em}
-.proto h2 span{background:linear-gradient(transparent 58%,var(--yellow) 58% 92%,transparent 92%);padding:0 .06em}
+.proto h2{margin:22px 0 0;font:700 clamp(34px,4.4vw,54px)/1.04 var(--display);letter-spacing:-.04em;white-space:nowrap}
+.proto h2 .hand{display:inline-block;height:1.22em;width:auto;vertical-align:-.32em;margin-left:-.02em}
 .pp-lead{margin:16px 0 26px;max-width:40ch;font-size:clamp(16px,1.3vw,19px);line-height:1.45;color:var(--ink-2)}
 .pp-flows{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 22px;padding:0;list-style:none}
 .pp-flows button{font:600 15px/1 var(--display);color:var(--ink);padding:12px 16px;border-radius:999px;cursor:pointer;border:1px solid rgba(255,255,255,.75);
@@ -185,8 +184,8 @@ h1 span{background:linear-gradient(transparent 58%,var(--yellow) 58% 92%,transpa
   <section class="proto" id="prototype" aria-label="Interactive prototype">
     <div class="wrap">
       <div>
-        <span class="pp-k rv">Interactive prototype</span>
-        <h2 class="rv" style="--dl:.1s">Try <span>PAWS</span> yourself.</h2>
+        <span class="eyebrow g rv">Interactive <b>prototype</b></span>
+        <h2 class="rv" style="--dl:.1s">Try PAWS <img class="hand" src="../assets/hand/h-yourself.svg" alt="yourself." width="258" height="66"></h2>
         <p class="pp-lead rv" style="--dl:.2s">All 42 screens and every tap from the Figma prototype. Pick a journey, then tap the screen as you would on a phone.</p>
         <ul class="pp-flows rv" style="--dl:.3s" aria-label="Start a journey"></ul>
         <p class="pp-help rv" style="--dl:.4s">Tap an empty spot to <b>see what&rsquo;s tappable</b>. Scroll inside the phone. Use <b>Back</b> or your left arrow key to go back.</p>
