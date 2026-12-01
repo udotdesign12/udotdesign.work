@@ -3,8 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>PAWS (UI/UX) | u.design</title>
-<meta name="description" content="PAWS is a pet adoption and rescue app for people hpw see the incident happened want to report it">
+<title>PAWS — Rescue and Adoption App Case Study | u.design</title>
+<meta name="description" content="PAWS: a UI/UX case study for a Delhi NCR stray rescue and adoption app. Report a hurt animal in under a minute, see which NGO is coming, adopt or sponsor a dog. 2026 redesign by Utkarsh Dwivedi.">
+<meta property="og:title" content="PAWS — Rescue and Adoption App | u.design">
+<meta property="og:description" content="Report a hurt stray in under a minute, see which NGO is coming, adopt or sponsor a dog.">
+<meta property="og:image" content="https://udotdesign.me/images/projects/paws/card.webp">
+<meta property="og:url" content="https://udotdesign.me/projects/paws.html">
 <link rel="icon" type="image/png" href="../images/about-page/logo.png">
 <link rel="stylesheet" href="../dock.css">
 <link rel="stylesheet" href="../shutter.css">
@@ -62,6 +66,15 @@ h1 span{background:linear-gradient(transparent 58%,var(--yellow) 58% 92%,transpa
 .story p{margin:0;font:400 18px/1.6 var(--display);color:var(--ink-2);max-width:60ch}
 .story .note{display:inline-block;margin-top:14px;font:700 12px/1 var(--display);letter-spacing:.08em;text-transform:uppercase;color:#8a8a86}
 
+
+/* case study: the Figma sections, stacked as one page */
+.case{width:min(1440px,calc(100% - 32px));margin:0 auto}
+.case .frame{padding:14px}
+.case .sheet{position:relative;z-index:3;border-radius:14px;overflow:hidden;background:#fff}
+.case .sheet img{width:100%;height:auto}
+.case .tip{margin:14px 0 0;text-align:center;font:400 13px/1.4 var(--display);color:var(--ink-2)}
+@media (min-width:768px){.case .tip{display:none}}
+
 /* back section: a sheet of grid paper torn over the page */
 .back{position:relative;margin-top:clamp(90px,14vh,150px);padding:clamp(90px,12vh,130px) 0 clamp(150px,20vh,190px);background:#f3f0e9 url(../assets/paper-grid.jpg) 0 0/720px auto repeat}
 .back::before{content:"";position:absolute;left:0;right:0;top:-40px;height:84px;
@@ -103,19 +116,34 @@ h1 span{background:linear-gradient(transparent 58%,var(--yellow) 58% 92%,transpa
   <header class="hero wrap">
     <span class="eyebrow g rv">Selected Work <b>03</b></span>
     <h1 class="rv" style="--dl:.12s">PAWS <span>(UI/UX)</span></h1>
-    <p class="lead rv" style="--dl:.24s">PAWS is a pet adoption and rescue app for people hpw see the incident happened want to report it</p>
+    <p class="lead rv" style="--dl:.24s">A rescue and adoption app for Delhi NCR: report a hurt stray in under a minute, see which NGO is coming, and adopt or sponsor a dog. A 2022 group project at UPID, redesigned in 2026.</p>
   </header>
 
-  <section class="wrap" aria-label="Project images">
-    <div class="frame cover g lift rv" style="--dl:.36s"><div class="slot"><small>Cover image coming soon</small></div></div>
-    <div class="story rv">
-      <h2>The project</h2>
-      <div><p>PAWS is a pet adoption and rescue app for people hpw see the incident happened want to report it</p><span class="note">Full write-up coming soon</span></div>
+  <section class="case" aria-label="Case study">
+    <div class="frame g lift rv" style="--dl:.36s">
+      <div class="sheet">
+        <img src="../images/projects/paws/01-intro.webp" width="2160" height="663" alt="PAWS is a stray-rescue app that makes reporting hurt animals, finding NGOs and adopting a friend simple" decoding="async">
+        <img src="../images/projects/paws/02-about.webp" width="2160" height="1290" alt="About the app and the challenge: an injured dog can wait hours because nobody knows which of 25+ NGOs to call" decoding="async">
+        <img src="../images/projects/paws/03-problem-solution.webp" width="2160" height="1140" alt="Problem and solution: PAWS turns a photo and a location into an alert for the nearest NGOs, with a live tracker" loading="lazy" decoding="async">
+        <img src="../images/projects/paws/04-brand.webp" width="2160" height="1140" alt="The PAWS mark on its grid, beside the three jobs of the app: report a rescue, track the NGO, adopt or sponsor" loading="lazy" decoding="async">
+        <img src="../images/projects/paws/05-competitors.webp" width="2160" height="1350" alt="Competitor analysis of six rescue and adoption apps, and what PAWS adds: a report-first home, a live case tracker and an NGO inbox" loading="lazy" decoding="async">
+        <img src="../images/projects/paws/06-billboard.webp" width="2160" height="1290" alt="Billboard mockup: Help is one tap away" loading="lazy" decoding="async">
+        <img src="../images/projects/paws/07-process.webp" width="2160" height="1026" alt="Design process: empathise, field visit, interview, wireframe, design" loading="lazy" decoding="async">
+        <img src="../images/projects/paws/08-personas.webp" width="2160" height="1226" alt="Four user personas from Delhi NCR: Anjali, Ankit, Anchal and Rinku, with a goal and a fear each" loading="lazy" decoding="async">
+        <img src="../images/projects/paws/09-photo.webp" width="2160" height="1230" alt="Every report reaches someone: a shelter photo with an NGO-accepted notification" loading="lazy" decoding="async">
+        <img src="../images/projects/paws/10-icons.webp" width="2160" height="1080" alt="Icon set and the PAWS app icon" loading="lazy" decoding="async">
+        <img src="../images/projects/paws/11-user-flow.webp" width="2160" height="1002" alt="User flow: report runs from photo and place to NGO accepts, live tracker and dog is safe; adopt branches to browse, meet and home" loading="lazy" decoding="async">
+        <img src="../images/projects/paws/12-mascot.webp" width="2160" height="1050" alt="Motu the guide mascot, and a street feeder quote: Hamari zindagi inhi ke naam hai" loading="lazy" decoding="async">
+        <img src="../images/projects/paws/13-mobile-app.webp" width="2160" height="1350" alt="The home screen: Seen an animal in trouble? with a one-tap report and urgent cases nearby" loading="lazy" decoding="async">
+        <img src="../images/projects/paws/14-report-60s.webp" width="2160" height="1230" alt="Report a stray in one minute: photo, map pin and urgency" loading="lazy" decoding="async">
+        <img src="../images/projects/paws/15-live.webp" width="2160" height="1230" alt="Live tracker: see who is coming and when they arrive" loading="lazy" decoding="async">
+        <img src="../images/projects/paws/16-ngo.webp" width="2160" height="1230" alt="One inbox for every NGO: accept, assign and update cases" loading="lazy" decoding="async">
+        <img src="../images/projects/paws/17-adopt.webp" width="2160" height="1230" alt="Adopt a friend, or sponsor one who can never leave the shelter" loading="lazy" decoding="async">
+        <img src="../images/projects/paws/18-posters.webp" width="2160" height="1230" alt="Out on the street: three campaign posters" loading="lazy" decoding="async">
+        <img src="../images/projects/paws/19-finale.webp" width="2160" height="2250" alt="42 screens across rescue, NGO, adoption, community and account, with team credits" loading="lazy" decoding="async">
+      </div>
     </div>
-    <div class="grid2">
-      <div class="frame g lift rv"><div class="slot"><small>Image coming soon</small></div></div>
-      <div class="frame g lift rv" style="--dl:.15s"><div class="slot"><small>Image coming soon</small></div></div>
-    </div>
+    <p class="tip">Pinch to zoom in on details.</p>
   </section>
 
   <section class="back" id="back" aria-label="Back">
