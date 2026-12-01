@@ -101,6 +101,43 @@ h1 span{background:linear-gradient(transparent 58%,var(--yellow) 58% 92%,transpa
   .back-card .t img{height:26px}
   .back-card .arw{width:52px;height:52px}
 }
+
+/* ---------- showcase: the kiosk as it was exhibited, and what visitors wrote ---------- */
+.show{padding:clamp(56px,8vw,110px) 0 0}
+.show h2{margin:22px 0 0;font:700 clamp(34px,4.4vw,54px)/1.04 var(--display);letter-spacing:-.04em}
+.show h2 .hand{display:inline-block;height:1.22em;width:auto;vertical-align:-.32em;margin-left:-.02em}
+.show .lead2{margin:14px 0 30px;max-width:54ch;font-size:clamp(16px,1.3vw,19px);line-height:1.45;color:var(--ink-2)}
+.sc-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:18px}
+.sc-grid figure{margin:0;padding:10px 10px 14px;border-radius:22px;display:flex;flex-direction:column;gap:10px}
+.sc-grid img{display:block;width:100%;height:100%;object-fit:cover;border-radius:14px;min-height:0}
+.sc-grid .ph{flex:1;min-height:0;border-radius:14px;overflow:hidden}
+.sc-grid figure>*,.wall>*{position:relative;z-index:3}
+.sc-grid figcaption{font:400 14px/1.4 var(--display);color:var(--ink-2);padding:0 6px}
+.sc-a{grid-column:span 7;height:520px}.sc-b{grid-column:span 5;height:520px}
+.sc-c{grid-column:span 5;height:430px}.sc-d{grid-column:span 4;height:430px}.sc-e{grid-column:span 3;height:430px}
+.sc-sub{margin:44px 0 16px;font:700 clamp(22px,2.2vw,28px)/1.15 var(--display);letter-spacing:-.03em}
+.sc-vids{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.sc-vids figure{margin:0;padding:10px 10px 14px;border-radius:22px;display:flex;flex-direction:column;gap:10px}
+.sc-vids figure>*{position:relative;z-index:3}
+.sc-vids video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:14px;background:#151515}
+.sc-vids figcaption{font:400 14px/1.4 var(--display);color:var(--ink-2);padding:0 6px}
+@media (max-width:700px){.sc-vids{grid-template-columns:1fr}}
+.say{padding:clamp(56px,8vw,110px) 0 0}
+.say-in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center}
+.say .hdr{display:block;width:min(478px,88vw);height:auto;margin:0}
+.notes{list-style:none;margin:30px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:16px 14px}
+.notes li{padding:12px 18px;border-radius:19px 40px 40px 0;font:400 18px/1.3 var(--display);color:var(--ink);transform:rotate(var(--r,0deg))}
+.notes li:nth-child(even){border-radius:40px 19px 0 40px}
+.wall{margin:0;padding:10px 10px 14px;border-radius:22px;transform:rotate(2deg)}
+.wall img{display:block;width:100%;height:auto;border-radius:14px}
+.wall figcaption{font:400 14px/1.4 var(--display);color:var(--ink-2);padding:10px 6px 0}
+@media (max-width:900px){
+  .sc-grid{grid-template-columns:1fr 1fr}
+  .sc-a{grid-column:1/-1;height:auto}.sc-b,.sc-c,.sc-d,.sc-e{grid-column:auto;height:auto}
+  .sc-grid .ph{aspect-ratio:4/3}.sc-e .ph{aspect-ratio:3/4}
+  .say-in{grid-template-columns:1fr}.wall{transform:none;max-width:460px}
+}
+@media (max-width:560px){.sc-grid{grid-template-columns:1fr}.sc-grid figure{grid-column:auto}}
 </style>
 </head>
 <body>
@@ -146,6 +183,47 @@ h1 span{background:linear-gradient(transparent 58%,var(--yellow) 58% 92%,transpa
     <p class="tip">Pinch to zoom in on details.</p>
   </section>
 
+  <section class="show" id="showcase" aria-label="Exhibition showcase">
+    <div class="wrap">
+      <span class="eyebrow g rv">Exhibition <b>showcase</b></span>
+      <h2 class="rv" style="--dl:.1s">The kiosk, <img class="hand" src="../assets/hand/h-built.svg" alt="built." width="161" height="59"></h2>
+      <p class="lead2 rv" style="--dl:.2s">Tracker Hunt went on show as a pop-up kiosk: a laser-cut DuckDuckGo frame with a phone stand, a poster wall that teaches the game, and stickers and acrylic keychains to take home.</p>
+      <div class="sc-grid">
+        <figure class="g rv sc-a"><div class="ph"><img src="../images/projects/tracker-hunt/showcase/exhibit-setup.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="The full kiosk: the game trailer on a screen, the laser-cut DuckDuckGo frame with a phone stand on a table, and the poster wall"></div><figcaption>The full kiosk: game trailer, laser-cut frame with the phone stand, and the poster wall.</figcaption></figure>
+        <figure class="g rv sc-b" style="--dl:.1s"><div class="ph"><img src="../images/projects/tracker-hunt/showcase/kiosk-stand.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="Laser-cut MDF frame: the duck aims a blaster at three trackers, with a phone on a stand in the middle"></div><figcaption>Laser-cut MDF frame: the duck takes aim at three trackers, and your phone sits in the middle.</figcaption></figure>
+        <figure class="g rv sc-c"><div class="ph"><img src="../images/projects/tracker-hunt/showcase/poster-wall.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="Poster wall with three DuckDuckGo Hunt posters and visitors' sticky notes"></div><figcaption>Three posters: the hook, how to play, and the story of the hunt.</figcaption></figure>
+        <figure class="g rv sc-d" style="--dl:.1s"><div class="ph"><img src="../images/projects/tracker-hunt/showcase/merch-table.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="Printed duck and tracker stickers and clear acrylic keychains laid out on a black table"></div><figcaption>Take-home kit: printed stickers and laser-engraved acrylic keychains.</figcaption></figure>
+        <figure class="g rv sc-e" style="--dl:.2s"><div class="ph"><img src="../images/projects/tracker-hunt/showcase/keychains.webp" width="1125" height="1500" loading="lazy" decoding="async" alt="Close-up of a sticker and acrylic keychains: the duck, Pip the tracker, the blaster and a name tag"></div><figcaption>The duck, Pip, the blaster and a name tag, in clear acrylic.</figcaption></figure>
+      </div>
+      <h3 class="sc-sub rv">Playtests</h3>
+      <div class="sc-vids">
+        <figure class="g rv" style="--dl:0.0s"><video src="../images/projects/tracker-hunt/showcase/playtest-1.mp4" poster="../images/projects/tracker-hunt/showcase/playtest-1.webp" muted loop playsinline preload="none" aria-label="Playtest clip 1: A visitor tracks Pip across the room, phone up."></video><figcaption>A visitor tracks Pip across the room, phone up.</figcaption></figure>
+        <figure class="g rv" style="--dl:0.1s"><video src="../images/projects/tracker-hunt/showcase/playtest-2.mp4" poster="../images/projects/tracker-hunt/showcase/playtest-2.webp" muted loop playsinline preload="none" aria-label="Playtest clip 2: Pip slips up the wall, so players look up and around."></video><figcaption>Pip slips up the wall, so players look up and around.</figcaption></figure>
+        <figure class="g rv" style="--dl:0.0s"><video src="../images/projects/tracker-hunt/showcase/playtest-3.mp4" poster="../images/projects/tracker-hunt/showcase/playtest-3.webp" muted loop playsinline preload="none" aria-label="Playtest clip 3: Turning on the spot to catch a fast tracker."></video><figcaption>Turning on the spot to catch a fast tracker.</figcaption></figure>
+        <figure class="g rv" style="--dl:0.1s"><video src="../images/projects/tracker-hunt/showcase/playtest-4.mp4" poster="../images/projects/tracker-hunt/showcase/playtest-4.webp" muted loop playsinline preload="none" aria-label="Playtest clip 4: Playing at the kiosk, with the frame and trailer behind."></video><figcaption>Playing at the kiosk, with the frame and trailer behind.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="say" id="feedback" aria-label="What people say">
+    <div class="wrap say-in">
+      <div>
+        <h2 class="rv" style="margin:0"><img class="hdr" src="../assets/hand/h-say.svg" alt="What people say." width="478" height="74"></h2>
+        <p class="lead2 rv" style="--dl:.1s;margin-bottom:0">Notes visitors stuck on the wall after playing.</p>
+        <ul class="notes">
+          <li class="g rv" style="--r:-3deg">&ldquo;Great time playing it &#9825;&rdquo;</li>
+          <li class="g rv" style="--r:2deg;--dl:.05s">&ldquo;Amazing game. Launch it soon. &#9825;&rdquo;</li>
+          <li class="g rv" style="--r:-2deg;--dl:.1s">&ldquo;Crazyyy! Waiting for a VR!&rdquo;</li>
+          <li class="g rv" style="--r:3deg;--dl:.15s">&ldquo;Wow! Engaging!! Grand feel.&rdquo;</li>
+          <li class="g rv" style="--r:-1deg;--dl:.2s">&ldquo;Super fun!!&rdquo;</li>
+          <li class="g rv" style="--r:2deg;--dl:.25s">&ldquo;Crazy VR game &#9825;&rdquo;</li>
+          <li class="g rv" style="--r:-2deg;--dl:.3s">&ldquo;Tried my best, yet ended with 6/10 :(&rdquo;</li>
+        </ul>
+      </div>
+      <figure class="wall g rv" style="--dl:.2s"><img src="../images/projects/tracker-hunt/showcase/feedback-wall.webp" width="590" height="770" loading="lazy" decoding="async" alt="Sticky notes from visitors on the poster wall, next to duck and tracker stickers"><figcaption>The real notes, on the poster wall.</figcaption></figure>
+    </div>
+  </section>
+
   <section class="back" id="back" aria-label="Back">
     <div class="wrap">
       <a class="back-card g lift rv" href="../about.html#projects" data-shutter>
@@ -182,5 +260,13 @@ document.querySelectorAll('nav.dock').forEach(d=>{
   d.dockMove=()=>move(cur());
 });
 })();</script>
+<script>
+/* playtest clips: play silently while on screen, pause when scrolled away */
+(()=>{const vids=[...document.querySelectorAll('.sc-vids video')];if(!vids.length)return;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(reduce){vids.forEach(v=>{v.controls=true});return}
+const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.play().catch(()=>{v.controls=true})}else v.pause()}),{threshold:.5});
+vids.forEach(v=>io.observe(v));})();
+</script>
 </body>
 </html>
