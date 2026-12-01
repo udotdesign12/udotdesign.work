@@ -105,6 +105,42 @@ h1 span{background:linear-gradient(transparent 58%,var(--yellow) 58% 92%,transpa
   .back-card .t img{height:26px}
   .back-card .arw{width:52px;height:52px}
 }
+
+/* ---------- prototype: the real Figma screens and taps, played in a phone ---------- */
+.proto{padding:clamp(56px,8vw,110px) 0 0}
+.proto .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(28px,5vw,72px);align-items:center}
+.pp-k{display:inline-block;font:700 12px/1 var(--display);letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin:0 0 14px}
+.proto h2{margin:0;font:700 clamp(34px,4.4vw,54px)/1.02 var(--display);letter-spacing:-.04em}
+.proto h2 span{background:linear-gradient(transparent 58%,var(--yellow) 58% 92%,transparent 92%);padding:0 .06em}
+.pp-lead{margin:16px 0 26px;max-width:40ch;font-size:clamp(16px,1.3vw,19px);line-height:1.45;color:var(--ink-2)}
+.pp-flows{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 22px;padding:0;list-style:none}
+.pp-flows button{font:600 15px/1 var(--display);color:var(--ink);padding:12px 16px;border-radius:999px;cursor:pointer;border:1px solid rgba(255,255,255,.75);
+  background:linear-gradient(164deg,rgba(255,255,255,.62),rgba(255,255,255,.28) 71%);box-shadow:0 10px 18px -10px rgba(18,18,18,.35),inset 0 1px 0 rgba(255,255,255,.9);transition:translate .4s var(--calm),background .2s}
+.pp-flows button:hover{translate:0 -2px}
+.pp-flows button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.pp-help{margin:0;font-size:14px;line-height:1.5;color:var(--ink-2)}
+.pp-help b{color:var(--ink)}
+.pp-side{display:flex;flex-direction:column;align-items:center;gap:16px}
+.pp-phone{--k:1;width:calc(384px*var(--k));height:calc(824px*var(--k));border-radius:calc(54px*var(--k));padding:calc(12px*var(--k));background:#151515;position:relative;
+  box-shadow:0 2px 0 1px #2a2a2a inset,0 40px 80px -30px rgba(18,18,18,.55),0 18px 30px -18px rgba(18,18,18,.4)}
+.pp-phone::before{content:"";position:absolute;z-index:4;left:50%;top:calc(22px*var(--k));width:calc(10px*var(--k));height:calc(10px*var(--k));border-radius:50%;background:#0b0b0b;transform:translateX(-50%)}
+.pp-vp{width:360px;height:800px;transform:scale(var(--k));transform-origin:0 0;border-radius:42px;overflow:hidden;position:relative;background:#f4f6f5}
+.pp-scr{position:absolute;inset:0;transition:opacity .22s ease,translate .32s var(--calm)}
+.pp-scr.enter{opacity:0;translate:24px 0}.pp-scr.enter.back{translate:-24px 0}
+.pp-scroll{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;scrollbar-width:none;overscroll-behavior:contain}
+.pp-scroll::-webkit-scrollbar{display:none}
+.pp-body{position:relative;width:360px}
+.pp-body>img{display:block;width:360px;height:auto}
+.pp-bar{position:absolute;left:0;width:360px;height:auto;pointer-events:none;display:block}
+.pp-hs{position:absolute;padding:0;margin:0;border:0;background:transparent;cursor:pointer;border-radius:10px;-webkit-tap-highlight-color:transparent}
+.pp-hs:focus-visible{outline:3px solid var(--coral);outline-offset:1px}
+.pp-flash .pp-hs{background:rgba(209,66,26,.18);box-shadow:0 0 0 2px rgba(209,66,26,.55) inset;transition:background .15s}
+.pp-meta{display:flex;align-items:center;gap:10px;font:600 14px/1 var(--display);color:var(--ink-2)}
+.pp-meta button{font:600 14px/1 var(--display);color:var(--ink);background:none;border:1px solid rgba(18,18,18,.18);border-radius:999px;padding:9px 13px;cursor:pointer}
+.pp-meta button:disabled{opacity:.35;cursor:default}
+.pp-name{min-width:12ch;text-align:center}
+@media (max-width:860px){.proto .wrap{grid-template-columns:1fr}.pp-side{order:2}}
+@media (prefers-reduced-motion:reduce){.pp-scr{transition:none}}
 </style>
 </head>
 <body>
@@ -146,6 +182,22 @@ h1 span{background:linear-gradient(transparent 58%,var(--yellow) 58% 92%,transpa
     <p class="tip">Pinch to zoom in on details.</p>
   </section>
 
+  <section class="proto" id="prototype" aria-label="Interactive prototype">
+    <div class="wrap">
+      <div>
+        <span class="pp-k rv">Interactive prototype</span>
+        <h2 class="rv" style="--dl:.1s">Try <span>PAWS</span> yourself.</h2>
+        <p class="pp-lead rv" style="--dl:.2s">All 42 screens and every tap from the Figma prototype. Pick a journey, then tap the screen as you would on a phone.</p>
+        <ul class="pp-flows rv" style="--dl:.3s" aria-label="Start a journey"></ul>
+        <p class="pp-help rv" style="--dl:.4s">Tap an empty spot to <b>see what&rsquo;s tappable</b>. Scroll inside the phone. Use <b>Back</b> or your left arrow key to go back.</p>
+      </div>
+      <div class="pp-side rv" style="--dl:.2s">
+        <div class="pp-phone"><div class="pp-vp" role="region" aria-label="PAWS app screen" aria-live="polite"></div></div>
+        <div class="pp-meta"><button type="button" class="pp-back">&larr; Back</button><span class="pp-name"></span><button type="button" class="pp-restart">Restart</button></div>
+      </div>
+    </div>
+  </section>
+
   <section class="back" id="back" aria-label="Back">
     <div class="wrap">
       <a class="back-card g lift rv" href="../about.html#projects" data-shutter>
@@ -182,5 +234,49 @@ document.querySelectorAll('nav.dock').forEach(d=>{
   d.dockMove=()=>move(cur());
 });
 })();</script>
+<script>
+/* PAWS prototype: screens and tap areas exported from the Figma prototype (all 7 light-mode flows) */
+(()=>{
+const D={"flows":[["5:16","Rescue a stray"],["6:236","NGO handles a case"],["7:217","Adopt or sponsor"],["8:338","New user"],["15:672","Home feed"],["18:975","Account"]],"screens":[{"id":"5:16","name":"Home","h":1012,"fixed":1,"hs":[[20,171,320,129,"5:103",0],[20,358,320,132,"6:155",0],[20,696,152,199,"7:292",0],[75,738,68,52,"7:217",1],[146,714,68,76,"5:103",1],[217,738,68,52,"15:672",1],[288,738,68,52,"18:975",1]],"img":"01.webp","bar":["01-bar.webp",700]},{"id":"5:103","name":"Report · Photo & place","h":888,"fixed":1,"hs":[[4,32,48,48,"back",0],[20,727,320,52,"5:166",1]],"img":"02.webp","bar":["02-bar.webp",699]},{"id":"5:166","name":"Report · Condition & urgency","h":878,"fixed":1,"hs":[[4,32,48,48,"back",0],[20,702,320,52,"6:93",1]],"img":"03.webp","bar":["03-bar.webp",674]},{"id":"6:93","name":"Report sent","h":852,"fixed":1,"hs":[[20,702,320,52,"6:155",1]],"img":"04.webp","bar":["04-bar.webp",674]},{"id":"6:155","name":"Case tracker","h":823,"fixed":1,"hs":[[4,32,48,48,"5:16",0]],"img":"05.webp","bar":["05-bar.webp",674]},{"id":"6:236","name":"NGO · Case inbox","h":873,"fixed":1,"hs":[[20,237,320,132,"6:326",0]],"img":"06.webp","bar":["06-bar.webp",715]},{"id":"6:326","name":"NGO · Case detail","h":817,"fixed":1,"hs":[[4,32,48,48,"back",0],[20,642,320,52,"6:236",1],[20,702,320,52,"6:236",1]],"img":"07.webp","bar":["07-bar.webp",614]},{"id":"7:217","name":"Adopt · Browse","h":880,"fixed":1,"hs":[[20,198,320,312,"7:292",0],[20,564,152,216,"7:292",0],[4,738,68,52,"5:16",1],[146,714,68,76,"5:103",1],[217,738,68,52,"15:672",1],[288,738,68,52,"18:975",1]],"img":"08.webp","bar":["08-bar.webp",700]},{"id":"7:292","name":"Pet profile · Sheru","h":847,"fixed":1,"hs":[[16,36,44,44,"back",0],[20,642,320,52,"7:398",1],[20,702,320,52,"7:340",1]],"img":"09.webp","bar":["09-bar.webp",614]},{"id":"7:340","name":"Sponsor · Moti","h":819,"fixed":1,"hs":[[4,32,48,48,"back",0],[20,702,320,52,"8:457",1]],"img":"10.webp","bar":["10-bar.webp",674]},{"id":"7:398","name":"Adoption application","h":800,"fixed":1,"hs":[[4,32,48,48,"back",0],[20,667,320,52,"5:16",1]],"img":"11.webp","bar":["11-bar.webp",639]},{"id":"8:338","name":"Welcome · Guest first","h":800,"fixed":1,"hs":[[20,640,320,52,"5:103",1],[20,702,320,52,"14:614",1]],"img":"12.webp","bar":["12-bar.webp",612]},{"id":"8:378","name":"Community","h":961,"fixed":1,"hs":[[4,738,68,52,"5:16",1],[75,738,68,52,"7:217",1],[146,714,68,76,"5:103",1],[217,738,68,52,"15:672",1],[288,738,68,52,"18:975",1]],"img":"13.webp","bar":["13-bar.webp",700]},{"id":"8:457","name":"Me · Profile","h":800,"fixed":1,"hs":[[4,738,68,52,"5:16",1],[75,738,68,52,"7:217",1],[146,714,68,76,"5:103",1],[217,738,68,52,"15:672",1],[288,738,68,52,"18:975",1]],"img":"14.webp","bar":["14-bar.webp",700]},{"id":"13:575","name":"Sign in","h":800,"fixed":0,"hs":[[0,28,360,689,"14:688",0],[20,307,320,52,"13:660",0],[20,412,320,52,"13:696",0],[20,482,237,21,"13:616",0],[20,607,320,70,"5:103",0]],"img":"15.webp"},{"id":"13:616","name":"Create account","h":800,"fixed":1,"hs":[[4,32,48,48,"back",0],[20,703,320,52,"13:660",1]],"img":"16.webp","bar":["16-bar.webp",675]},{"id":"13:660","name":"Verify code","h":800,"fixed":1,"hs":[[4,32,48,48,"back",0],[20,728,320,52,"13:696",1]],"img":"17.webp","bar":["17-bar.webp",700]},{"id":"13:696","name":"How do you want to help","h":882,"fixed":1,"hs":[[4,32,48,48,"back",0],[20,728,320,52,"14:730",1]],"img":"18.webp","bar":["18-bar.webp",700]},{"id":"14:614","name":"About PAWS","h":800,"fixed":1,"hs":[[20,668,320,52,"14:646",1],[20,728,320,52,"13:575",1]],"img":"19.webp","bar":["19-bar.webp",640]},{"id":"14:646","name":"Who are you","h":800,"fixed":1,"hs":[[20,728,320,52,"13:575",1]],"img":"20.webp","bar":["20-bar.webp",700]},{"id":"14:688","name":"NGO login","h":800,"fixed":1,"hs":[[4,32,48,48,"back",0],[20,643,320,52,"6:236",1]],"img":"21.webp","bar":["21-bar.webp",615]},{"id":"14:730","name":"ID verification","h":800,"fixed":1,"hs":[[4,32,48,48,"back",0],[20,728,320,52,"5:16",1]],"img":"22.webp","bar":["22-bar.webp",700]},{"id":"15:672","name":"Home feed · categories","h":1040,"fixed":2,"hs":[[244,36,44,44,"19:1244",0],[6,94,58,75,"5:103",0],[64,94,58,75,"7:217",0],[122,94,58,92,"15:949",0],[180,94,58,75,"15:814",0],[238,94,58,75,"15:899",0],[296,94,58,75,"17:837",0],[157,529,62,20,"17:1119",0],[150,906,62,20,"17:1119",0],[238,660,102,48,"19:1160",1],[4,738,68,52,"5:16",1],[75,738,68,52,"7:217",1],[146,714,68,76,"5:103",1],[288,738,68,52,"18:975",1]],"img":"23.webp","bar":["23-bar.webp",653]},{"id":"15:814","name":"Fun · Events","h":800,"fixed":1,"hs":[[4,32,48,48,"back",0],[4,738,68,52,"5:16",1],[75,738,68,52,"7:217",1],[146,714,68,76,"5:103",1],[217,738,68,52,"15:672",1],[288,738,68,52,"18:975",1]],"img":"24.webp","bar":["24-bar.webp",700]},{"id":"15:899","name":"Funding · Fundraiser","h":800,"fixed":1,"hs":[[4,32,48,48,"back",0]],"img":"25.webp","bar":["25-bar.webp",675]},{"id":"15:949","name":"Animal abuse · Report","h":830,"fixed":1,"hs":[[4,32,48,48,"back",0],[20,703,320,52,"15:1004",1]],"img":"26.webp","bar":["26-bar.webp",675]},{"id":"15:1004","name":"Animal abuse · Case status","h":800,"fixed":1,"hs":[[4,32,48,48,"back",0]],"img":"27.webp","bar":["27-bar.webp",700]},{"id":"17:837","name":"Info · Pet profile (Tommy)","h":893,"fixed":1,"hs":[[4,32,48,48,"back",0],[152,92,56,77,"17:981",0],[20,500,100,69,"17:921",0],[4,738,68,52,"5:16",1],[75,738,68,52,"7:217",1],[146,714,68,76,"5:103",1],[217,738,68,52,"15:672",1],[288,738,68,52,"18:975",1]],"img":"28.webp","bar":["28-bar.webp",700]},{"id":"17:921","name":"Info · Vaccination tracker","h":800,"fixed":1,"hs":[[4,32,48,48,"back",0]],"img":"29.webp","bar":["29-bar.webp",640]},{"id":"17:981","name":"Info · Add another pet","h":800,"fixed":1,"hs":[[4,32,48,48,"back",0],[20,728,320,52,"17:837",1]],"img":"30.webp","bar":["30-bar.webp",700]},{"id":"17:1039","name":"Favourites","h":800,"fixed":1,"hs":[[4,32,48,48,"back",0],[4,738,68,52,"5:16",1],[75,738,68,52,"7:217",1],[146,714,68,76,"5:103",1],[217,738,68,52,"15:672",1],[288,738,68,52,"18:975",1]],"img":"31.webp","bar":["31-bar.webp",700]},{"id":"17:1119","name":"Share sheet","h":800,"fixed":2,"hs":[[4,32,48,48,"back",0],[20,720,320,52,"back",0]],"img":"32.webp"},{"id":"18:975","name":"Account","h":835,"fixed":1,"hs":[[20,214,320,61,"14:730",0],[20,275,320,61,"18:1104",0],[20,336,320,61,"18:1382",0],[20,397,320,61,"17:1039",0],[20,458,320,60,"17:837",0],[20,532,320,61,"18:1194",0],[20,593,320,60,"18:1249",0],[20,667,320,68,"18:1334",0],[4,738,68,52,"5:16",1],[75,738,68,52,"7:217",1],[146,714,68,76,"5:103",1],[217,738,68,52,"15:672",1]],"img":"33.webp","bar":["33-bar.webp",700]},{"id":"18:1104","name":"My cases","h":800,"fixed":1,"hs":[[4,32,48,48,"back",0],[20,153,320,132,"6:155",0],[4,738,68,52,"5:16",1],[75,738,68,52,"7:217",1],[146,714,68,76,"5:103",1],[217,738,68,52,"15:672",1],[288,738,68,52,"18:975",1]],"img":"34.webp","bar":["34-bar.webp",700]},{"id":"18:1194","name":"Talk to support","h":800,"fixed":1,"hs":[[4,32,48,48,"back",0]],"img":"35.webp","bar":["35-bar.webp",711]},{"id":"18:1249","name":"Settings","h":800,"fixed":0,"hs":[[4,32,48,48,"back",0]],"img":"36.webp"},{"id":"18:1334","name":"Donate to PAWS","h":800,"fixed":1,"hs":[[4,32,48,48,"back",0]],"img":"37.webp","bar":["37-bar.webp",675]},{"id":"18:1382","name":"My posts","h":800,"fixed":1,"hs":[[4,32,48,48,"back",0],[4,738,68,52,"5:16",1],[75,738,68,52,"7:217",1],[146,714,68,76,"5:103",1],[217,738,68,52,"15:672",1],[288,738,68,52,"18:975",1]],"img":"38.webp","bar":["38-bar.webp",700]},{"id":"19:1160","name":"Add post","h":800,"fixed":1,"hs":[[4,32,48,48,"back",0],[20,703,320,52,"19:1219",1]],"img":"39.webp","bar":["39-bar.webp",675]},{"id":"19:1219","name":"Post published","h":800,"fixed":1,"hs":[[20,668,320,52,"17:1119",1],[20,728,320,52,"15:672",1]],"img":"40.webp","bar":["40-bar.webp",640]},{"id":"19:1244","name":"NGOs near you","h":800,"fixed":1,"hs":[[4,32,48,48,"back",0],[20,197,320,83,"19:1372",0],[4,738,68,52,"5:16",1],[75,738,68,52,"7:217",1],[146,714,68,76,"5:103",1],[217,738,68,52,"15:672",1],[288,738,68,52,"18:975",1]],"img":"41.webp","bar":["41-bar.webp",700]},{"id":"19:1372","name":"NGO profile · Posh Foundation","h":911,"fixed":1,"hs":[[16,36,44,44,"back",0]],"img":"42.webp","bar":["42-bar.webp",640]}]};
+const IMG='../images/projects/paws/proto/';
+const S=Object.fromEntries(D.screens.map(x=>[x.id,x]));
+const root=document.getElementById('prototype'),vp=root.querySelector('.pp-vp'),phone=root.querySelector('.pp-phone'),flowsEl=root.querySelector('.pp-flows');
+const nameEl=root.querySelector('.pp-name'),backBtn=root.querySelector('.pp-back');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let stack=[],cur=null,flow=D.flows[0][0];
+const seen=new Set();const pre=id=>{const x=S[id];if(!x||seen.has(id))return;seen.add(id);new Image().src=IMG+x.img;if(x.bar)new Image().src=IMG+x.bar[0]};
+function hot(h,parent){const b=document.createElement('button');b.type='button';b.className='pp-hs';
+  b.style.cssText=`left:${h[0]}px;top:${h[1]}px;width:${h[2]}px;height:${h[3]}px`;
+  b.setAttribute('aria-label',h[4]==='back'?'Back':'Go to '+S[h[4]].name);
+  b.addEventListener('click',e=>{e.stopPropagation();h[4]==='back'?goBack():go(h[4])});parent.append(b)}
+function render(id,dir){
+  const x=S[id];cur=id;const el=document.createElement('div');el.className='pp-scr';
+  const sc=document.createElement('div');sc.className='pp-scroll';const body=document.createElement('div');body.className='pp-body';
+  const im=new Image();im.src=IMG+x.img;im.width=360;im.height=x.h;im.alt=x.name;im.decoding='async';body.append(im);
+  /* bigger areas first, so small buttons sit on top of the cards they live in */
+  const hs=[...x.hs].sort((a,b)=>b[2]*b[3]-a[2]*a[3]);
+  hs.filter(h=>!h[5]).forEach(h=>hot(h,body));sc.append(body);el.append(sc);
+  if(x.bar){const bar=new Image();bar.className='pp-bar';bar.src=IMG+x.bar[0];bar.alt='';bar.style.top=x.bar[1]+'px';el.append(bar)}
+  hs.filter(h=>h[5]).forEach(h=>hot(h,el));
+  el.addEventListener('click',()=>{el.classList.add('pp-flash');setTimeout(()=>el.classList.remove('pp-flash'),650)});
+  const old=[...vp.children];
+  if(!reduce&&old.length){el.classList.add('enter');if(dir<0)el.classList.add('back');vp.append(el);requestAnimationFrame(()=>requestAnimationFrame(()=>el.classList.remove('enter','back')));setTimeout(()=>old.forEach(o=>o.remove()),340)}
+  else{old.forEach(o=>o.remove());vp.append(el)}
+  nameEl.textContent=x.name;backBtn.disabled=!stack.length;
+  x.hs.forEach(h=>h[4]!=='back'&&pre(h[4]));
+}
+function go(id){if(!S[id])return;if(cur)stack.push(cur);render(id,1)}
+function goBack(){if(!stack.length)return;render(stack.pop(),-1)}
+function start(id){flow=id;stack=[];cur=null;render(id,0);flowsEl.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.id===id))}
+D.flows.forEach(([id,label])=>{const li=document.createElement('li'),b=document.createElement('button');b.type='button';b.textContent=label;b.dataset.id=id;b.setAttribute('aria-pressed','false');b.addEventListener('click',()=>start(id));li.append(b);flowsEl.append(li)});
+backBtn.addEventListener('click',goBack);root.querySelector('.pp-restart').addEventListener('click',()=>start(flow));
+root.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'&&!/INPUT|TEXTAREA/.test(e.target.tagName)){goBack()}});
+/* fit the phone to the space: never wider than the column, never taller than most of the screen */
+function fit(){const w=Math.min(root.querySelector('.wrap').clientWidth,innerWidth-32),h=innerHeight-200;/* leave room for the site dock and the Back/Restart row */const k=Math.min(1,w/384,h/824);phone.style.setProperty('--k',k.toFixed(4))}
+addEventListener('resize',fit);fit();
+/* load the first screens only when the section comes near */
+new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){start(flow);o.disconnect()}},{rootMargin:'600px 0px'}).observe(root);
+})();
+</script>
 </body>
 </html>
