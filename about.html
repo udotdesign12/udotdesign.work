@@ -3,8 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Utkarsh | u.design</title>
+<title>About and work | Utkarsh Dwivedi, u.design</title>
 <meta name="description" content="Utkarsh Dwivedi, designer at NID Bangalore: retail spaces, fixtures, products, brands and the stories around them.">
+<meta property="og:title" content="Utkarsh Dwivedi | u.design"><meta property="og:description" content="Retail spaces, fixtures, products and brands, designed to make people stop."><meta property="og:image" content="https://udotdesign.me/images/about-page/photo.jpg"><meta property="og:url" content="https://udotdesign.me/about.html">
 <link rel="icon" type="image/png" href="images/about-page/logo.png">
 <link rel="stylesheet" href="dock.css">
 <link rel="stylesheet" href="shutter.css">
@@ -26,8 +27,8 @@ a{color:inherit}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
 /* ---------- stage: the 1440-wide Figma frame, scaled to the window ---------- */
-#wrap{position:relative;overflow:clip;height:calc(4718px * var(--s))}
-.stage{position:absolute;top:0;left:calc(50% - 720px * var(--s));width:1440px;height:4718px;transform:scale(var(--s));transform-origin:0 0}
+#wrap{position:relative;overflow:clip;height:calc(5010px * var(--s))}
+.stage{position:absolute;top:0;left:calc(50% - 720px * var(--s));width:1440px;height:5010px;transform:scale(var(--s));transform-origin:0 0}
 .a{position:absolute}
 .bg{position:absolute;left:calc(var(--bleed) * -1);right:calc(var(--bleed) * -1)}
 /* backgrounds from the Figma: FigJam-style dot grid, with grid-paper bands torn in between,
@@ -64,9 +65,9 @@ section,.sec{position:absolute;left:0;width:1440px;z-index:2}
 /* Apple-style finish: a specular sheen across the top of every glass surface, and a lift that answers the pointer */
 .g::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:1;
   background:radial-gradient(120% 70% at 30% 0%,rgba(255,255,255,.55) 0%,rgba(255,255,255,0) 55%),linear-gradient(180deg,rgba(255,255,255,.22),rgba(255,255,255,0) 30%)}
-.wcard,.icard,.pill,.app,.chip,.qcard,.ctl{transition:translate .6s var(--calm),box-shadow .6s var(--calm),opacity .7s ease-out var(--dl,0s),transform 1s var(--calm) var(--dl,0s)}
+.wcard,.pill,.app,.chip,.qcard,.ctl{transition:translate .6s var(--calm),box-shadow .6s var(--calm),opacity .7s ease-out var(--dl,0s),transform 1s var(--calm) var(--dl,0s)}
 @media (hover:hover){
-  .wcard:hover,.icard:hover,.qcard:hover{translate:0 -6px;box-shadow:0 3px 5px rgba(20,24,40,.12),0 14px 26px -6px rgba(20,30,80,.24),0 44px 80px -24px rgba(40,70,170,.46),
+  .wcard:hover,.qcard:hover{translate:0 -6px;box-shadow:0 3px 5px rgba(20,24,40,.12),0 14px 26px -6px rgba(20,30,80,.24),0 44px 80px -24px rgba(40,70,170,.46),
     inset 0 2px 2px rgba(255,255,255,.95),inset 0 -2px 3px rgba(255,255,255,.45),inset 0 0 36px rgba(255,255,255,.5),inset 0 -14px 28px -10px rgba(120,155,255,.25)}
   .pill:hover,.app:hover,.chip:hover,.ctl:hover{translate:0 -3px}
 }
@@ -74,12 +75,12 @@ section,.sec{position:absolute;left:0;width:1440px;z-index:2}
 /* type: tracking tightens as size grows, loosens on small caps */
 .m-line .grp span{letter-spacing:-.03em}
 .stat b{letter-spacing:-.035em}
-.stat small{letter-spacing:.06em;margin-top:4px}
-.wcard h3{letter-spacing:-.035em}
-.wcard p,.icard .tx p,.pill span,.lead2,.qcard q{letter-spacing:-.005em}
+.stat small{margin-top:10px}
+.wcard h3{letter-spacing:-.03em}
+.wcard p,.pill span,.lead2,.qcard q{letter-spacing:-.005em}
 .pill b{letter-spacing:-.025em}
 .chip,.ctl,.seework{letter-spacing:-.01em}
-@media (prefers-reduced-motion:reduce){.wcard,.icard,.pill,.app,.chip,.qcard,.ctl{transition:none}.wcard:hover,.icard:hover,.qcard:hover,.pill:hover,.app:hover,.chip:hover,.ctl:hover{translate:none}}
+@media (prefers-reduced-motion:reduce){.wcard,.pill,.app,.chip,.qcard,.ctl{transition:none}.wcard:hover,.qcard:hover,.pill:hover,.app:hover,.chip:hover,.ctl:hover{translate:none}}
 
 /* ---------- hero ---------- */
 .s-hero{top:0;height:720px}
@@ -99,19 +100,19 @@ section,.sec{position:absolute;left:0;width:1440px;z-index:2}
 .pin{left:919px;top:138px;width:74px;height:74px;border:1.5px solid rgba(255,255,255,.9);border-radius:37px 37px 37px 4px;background:#0acf83;padding:7px;
   filter:drop-shadow(0 1px 1px rgba(40,32,20,.12)) drop-shadow(0 10px 14px rgba(41,69,171,.18))}
 .pin img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:62% 28%}
-.status{left:561px;top:299px;display:flex;align-items:flex-start;white-space:nowrap}
+.status{left:561px;top:286px;display:flex;align-items:flex-start;white-space:nowrap}
 .status img{width:63px;height:63px;margin-right:-14px}
 .status span{padding-top:7px;font:700 16px/1.04 var(--display);color:#000}
 
-.ibox{left:384px;top:360px;width:663px;height:138px}
-.ibox .frame{position:absolute;left:3.78px;top:3.45px;width:655.44px;height:131.1px;border:1px solid #2eaedc}
+.ibox{left:356px;top:342px;width:728px;height:206px}
+.ibox .frame{position:absolute;inset:4px;border:1px solid #2eaedc}
 .ibox .h{position:absolute;width:8.5px;height:7.76px;background:#fff;border:.5px solid #2eaedc}
-.ibox .h1{left:0;top:1px}.ibox .h2{left:654.5px;top:0}.ibox .h3{left:654.5px;top:130.24px}.ibox .h4{left:0;top:129.38px}
-.ibox p{position:absolute;left:6.5px;top:27px;width:650px;margin:0;text-align:center;font:400 16px/1.32 var(--display);color:var(--ink)}
+.ibox .h1{left:0;top:0}.ibox .h2{right:0;top:0}.ibox .h3{right:0;bottom:0}.ibox .h4{left:0;bottom:0}
+.ibox p{position:absolute;left:28px;right:28px;top:50%;translate:0 -50%;margin:0;text-align:center;font:400 20px/1.5 var(--display);letter-spacing:-.01em;text-wrap:pretty;color:var(--ink)}
 .ibox mark{background:none;color:inherit;position:relative;white-space:nowrap}
-.ibox mark::before{content:"";position:absolute;left:-2px;right:-2px;bottom:1px;height:7px;background:var(--yellow);z-index:-1;transform:scaleX(0);transform-origin:left;transition:transform .5s var(--out)}
+.ibox mark::before{content:"";position:absolute;left:-2px;right:-2px;bottom:2px;height:9px;background:var(--yellow);z-index:-1;transform:scaleX(0);transform-origin:left;transition:transform .5s var(--out)}
 .ibox p{isolation:isolate}
-.ibox .hand{display:inline-block;width:283px;height:22px;vertical-align:-6px;margin-left:2px}
+.ibox .hand{display:inline-block;width:340px;height:26.4px;vertical-align:-7px;margin:0 -5px 0 2px}
 
 .orai{left:348px;top:154px;width:170px;height:80px}
 .tag{width:146px;height:38px;border-radius:34px;display:flex;align-items:center;justify-content:center;font:700 16px/1.04 var(--display);white-space:nowrap;
@@ -122,12 +123,12 @@ section,.sec{position:absolute;left:0;width:1440px;z-index:2}
 .orai .tag{position:absolute;left:1.7px;top:8.2px;transform:rotate(6.55deg);border:1.5px solid #e8471a;background:linear-gradient(171deg,#e8471a 13%,#c9411b 87%);color:#121212}
 .orai .arw{position:absolute;left:130.93px;top:41.48px;width:30.13px;height:31.92px;display:grid;place-items:center}
 .orai .arw img{width:18.65px;height:22.24px;transform:rotate(-28.64deg)}
-.ud{left:1047px;top:490px;width:170px;height:66px}
+.ud{left:1078px;top:542px;width:170px;height:66px}
 .ud .cur{position:absolute;left:0;top:0;width:33.85px;height:35.7px;display:grid;place-items:center}
 .ud .cur img{width:21px;height:25.1px;transform:rotate(150.19deg)}
 .ud .tag{position:absolute;left:20.42px;top:24px;transform:rotate(-1.62deg);border:1.5px solid rgba(255,255,255,.9);background:#fc0;color:var(--ink)}
 
-.seework{left:627px;top:525px;width:171px;height:44px;border-radius:34px;border:1.5px solid rgba(255,255,255,.9);display:flex;align-items:center;justify-content:center;
+.seework{left:630px;top:578px;width:180px;height:48px;border-radius:34px;border:1.5px solid rgba(255,255,255,.9);display:flex;align-items:center;justify-content:center;
   background:linear-gradient(171deg,rgba(255,255,255,.85) 13%,rgba(227,235,255,.55) 87%);box-shadow:0 16px 32px -12px rgba(41,69,171,.28),inset 0 2px 2px #fff;
   font:700 16px/1 var(--display);color:#121212;text-decoration:none;transition:transform .2s var(--out),box-shadow .2s}
 .seework:hover{box-shadow:0 20px 36px -12px rgba(41,69,171,.38),inset 0 2px 2px #fff}
@@ -163,34 +164,53 @@ section,.sec{position:absolute;left:0;width:1440px;z-index:2}
 .app img.full{width:75px;height:75px;border-radius:19px}
 .app img.slim{width:36px}
 .m-chips{height:41px}
-.chip{width:145.83px;height:41px;border-radius:50px;display:flex;align-items:center;justify-content:center;margin-right:16px;flex:none;
+.chip{height:41px;padding:0 20px;border-radius:50px;display:flex;align-items:center;justify-content:center;margin-right:16px;flex:none;
   font:700 15px/1 var(--display);color:var(--ink);white-space:nowrap}
 
-.stat{display:flex;flex-direction:column;align-items:center;text-align:center}
-.stat b{font:700 64px/1.04 var(--display);color:var(--num);display:block;height:67px;font-variant-numeric:tabular-nums}
-.stat small{font:400 12px/1.04 var(--display);color:#000;display:block}
+/* everything below the marquees sits on one 1303px grid: the same edges as the project cards */
+.stat{display:flex;flex-direction:column;align-items:flex-start;padding-top:18px;border-top:1.5px solid rgba(18,18,18,.16)}
+.stat b{font:700 54px/1 var(--display);color:var(--ink);display:block;font-variant-numeric:tabular-nums}
+.stat small{font:400 16px/1.3 var(--display);color:var(--ink-2);display:block}
 .stat.flick b{animation:flick 2.4s linear 1}
 @keyframes flick{0%{opacity:.15}8%{opacity:.85}13%{opacity:.3}22%{opacity:.95}30%{opacity:.5}42%{opacity:1}50%{opacity:.7}62%{opacity:1}100%{opacity:1}}
 
-.icard{width:341px;height:341px;border-radius:19px}
-.icard .im{position:absolute;left:27px;top:27px;width:287px;height:134px;background:#d9d9d9;overflow:hidden}
-.icard .im img{position:absolute;left:-1px;top:-112px;width:288px;height:369px;object-fit:cover}
-.icard .tx{position:absolute;top:190px;display:flex;flex-direction:column;align-items:center;text-align:center}
-.icard .tx p{margin:0;font:400 16px/1.45 var(--display);color:var(--ink)}
+.now{width:1303px;height:404px;border-radius:24px;padding:14px;display:grid;grid-template-columns:413px 1fr;gap:14px}
+.now>*{position:relative;z-index:3;border-radius:14px;overflow:hidden}
+.now .im img{width:100%;height:100%;object-fit:cover;object-position:30% 50%}
+.now .rows{margin:0;background:rgba(255,255,255,.78);display:grid;grid-template-rows:repeat(3,1fr);padding:4px 40px}
+.now .row{display:grid;grid-template-columns:230px 1fr;gap:32px;align-items:center}
+.now .row+.row{border-top:1.5px solid rgba(18,18,18,.1)}
+.now dt img{height:34px;width:auto}
+.now dd{margin:0;font:400 20px/1.5 var(--display);letter-spacing:-.01em;color:var(--ink);text-wrap:pretty}
 
 /* ---------- selected work ---------- */
-.wcard{width:413px;height:498px;border-radius:19px;padding:15px 0 0 25px;display:block;text-decoration:none;color:inherit;cursor:pointer}
-.wcard .im{width:365px;height:369px;border-radius:10px;background:#d9d9d9;overflow:hidden}
-.wcard .im img{width:100%;height:100%;object-fit:cover}
-.wcard h3{margin:19px 0 0;width:345px;font:400 32px/1.04 var(--display);letter-spacing:-1.28px;color:#000}
-.wcard p{margin:6px 0 0;width:345px;font:400 16px/1.04 var(--display);letter-spacing:-.64px;color:#000}
+.wcard{width:413px;height:500px;border-radius:24px;padding:14px;display:flex;flex-direction:column;text-decoration:none;color:inherit;cursor:pointer}
+.wcard.wide{width:635.5px;height:406px}
+.wcard>*{position:relative;z-index:3}
+.wcard .im{height:356px;flex:none;border-radius:14px;overflow:hidden}
+.wcard.wide .im{height:280px}
+.wcard .im img{width:100%;height:100%;object-fit:cover;transition:scale 1.2s var(--calm)}
+.wcard .tl{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin:18px 8px 0}
+.wcard h3{margin:0;font:700 26px/1.15 var(--display);color:var(--ink)}
+.wcard .tl span{font:400 16px/1 var(--display);color:var(--ink-2);white-space:nowrap}
+.wcard p{margin:8px 8px 0;font:400 16px/1.45 var(--display);color:#2e2e2b;text-wrap:pretty}
+@media (hover:hover){.wcard:hover .im img{scale:1.03}}
+.wcard:focus-visible{outline:2px solid var(--coral);outline-offset:5px}
+/* covers set in type, for projects whose photos are still being prepared */
+.tc{display:flex;flex-direction:column;justify-content:space-between;height:100%;padding:22px 24px 18px;color:#fbfbf9}
+.tc small{font:400 16px/1.2 var(--display)}
+.tc b{font:700 104px/.95 var(--display);letter-spacing:-.045em;white-space:nowrap}
+.tc.anu{background:repeating-linear-gradient(90deg,rgba(0,0,0,.16) 0 1px,transparent 1px 13px,rgba(255,255,255,.05) 13px 21px,transparent 21px 34px),#9d2f28}
+.tc.abe{background:linear-gradient(rgba(20,60,110,.13) 1px,transparent 1px) 0 -1px/34px 34px,linear-gradient(90deg,rgba(20,60,110,.13) 1px,transparent 1px) -1px 0/34px 34px,#c5d5e4;color:#14202c}
+.tc.abe b{font-size:78px}
 
 /* ---------- journey ---------- */
-.pill{border-radius:19px 40px 40px 0;padding:10px 14px;display:flex;flex-direction:column;justify-content:center}
+.pill{border-radius:19px 40px 40px 0;padding:10px 20px;display:flex;flex-direction:column;justify-content:center}
 .pill.flip{border-radius:40px 0 19px 40px;align-items:flex-end;text-align:right}
 .pill b{font:700 24px/1.2 var(--display);letter-spacing:-.48px;color:var(--ink);white-space:nowrap}
 .pill span{font:400 16px/1.2 var(--display);color:var(--ink-2)}
-.pill img{height:27px;width:auto;margin:-2px 0 4px}
+.pill img{height:27px;width:auto;margin:-2px 0 4px;align-self:flex-start}
+.pill.flip img{align-self:flex-end}
 .pill.next{border-radius:19px;align-items:center;text-align:center;padding:0 22px}
 
 /* ---------- what people say ---------- */
@@ -203,7 +223,15 @@ section,.sec{position:absolute;left:0;width:1440px;z-index:2}
 .qcard q{position:absolute;left:37px;top:186px;width:282px;font:400 16px/1.5 var(--display);quotes:none;color:var(--ink-2)}
 
 /* ---------- end ---------- */
-.foot{top:4458px;height:220px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center}
+.foot{top:4390px;height:620px;display:flex;flex-direction:column;align-items:center;padding-top:64px;text-align:center}
+.foot h2{margin:0;font:700 68px/1.05 var(--display);letter-spacing:-.045em}
+.foot h2 .hw{display:inline-block;padding:0 .05em;background:linear-gradient(transparent 52%,var(--yellow) 52% 90%,transparent 90%)}
+.foot h2 .hw img{display:inline-block;width:2.577em;height:1.154em;vertical-align:-.295em}
+.foot .ask{margin:18px 0 0;max-width:34em;font:400 20px/1.5 var(--display);letter-spacing:-.01em;color:var(--ink-2);text-wrap:balance}
+.foot .cta1{margin:32px 0 56px;height:56px;padding:0 28px;border-radius:34px;display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:#fff;font:700 16px/1 var(--display);letter-spacing:-.01em;text-decoration:none;
+  box-shadow:0 10px 20px -6px rgba(0,0,0,.35);transition:translate .6s var(--calm)}
+.foot .cta1:active{scale:.97}.foot .cta1:focus-visible{outline:2px solid var(--coral);outline-offset:4px}
+@media (hover:hover){.foot .cta1:hover{translate:0 -3px}}
 .foot nav{display:flex;gap:30px}
 .foot nav a{display:flex;flex-direction:column;align-items:center;gap:12px;text-decoration:none;font:700 13px/1 var(--display);letter-spacing:.01em;color:var(--ink)}
 .foot .tile{position:relative;display:block;width:64px;height:64px;border-radius:17px;overflow:hidden;transition:translate .6s var(--calm),box-shadow .6s var(--calm);
@@ -214,7 +242,7 @@ section,.sec{position:absolute;left:0;width:1440px;z-index:2}
 @media (hover:hover){.foot nav a:hover .tile{translate:0 -5px;box-shadow:0 0 0 1px rgba(255,255,255,.7),0 3px 5px rgba(20,24,40,.14),0 16px 26px -8px rgba(20,30,80,.28),0 40px 60px -20px rgba(40,70,170,.44)}}
 .foot nav a:active .tile{scale:.95;transition-duration:.12s}
 .foot nav a:focus-visible .tile{outline:2px solid var(--coral);outline-offset:4px}
-.foot small{font:400 13px/1 var(--display);color:var(--ink-2)}
+.foot small{margin-top:28px;font:400 13px/1 var(--display);color:var(--ink-2)}
 
 /* ---------- motion ---------- */
 /* slow, calm motion: long ease-outs with no bounce, like paper settling on a desk */
@@ -253,15 +281,16 @@ section,.sec{position:absolute;left:0;width:1440px;z-index:2}
 .night .dots::before,.night .band .grid,.night .band::before,.night .band::after{filter:invert(.92) hue-rotate(180deg) brightness(.9)}
 .night .band .grid{background-color:#1b1a18}
 .night .grain{opacity:.25;mix-blend-mode:screen}
-.night body,.night .ibox p,.night .stat small,.night .wcard h3,.night .wcard p,.night .pill b,.night .icard .tx p,.night .ctl,.night .chip,.night .seework,.night .status span,.night .qcard .nm{color:#f4f4f1}
-.night .pill span,.night .lead2,.night .qcard q,.night .qcard .nm small,.night .foot small{color:#a9a9a3}
-.night .stat b,.night .m-line .grp span{color:#c9c6bf}
+.night body,.night .ibox p,.night .stat b,.night .wcard h3,.night .pill b,.night .now dd,.night .foot h2,.night .ctl,.night .chip,.night .seework,.night .status span,.night .qcard .nm{color:#f4f4f1}
+.night .pill span,.night .wcard p,.night .wcard .tl span,.night .stat small,.night .foot .ask,.night .lead2,.night .qcard q,.night .qcard .nm small,.night .foot small{color:#a9a9a3}
+.night .m-line .grp span{color:#c9c6bf}
 .night .ctl .bar{background:#f4f4f1}.night .ctl .play{border-left-color:#f4f4f1}.night .ctl .ic{filter:invert(1)}
 .night .g{border-color:rgba(255,255,255,.18);background:linear-gradient(135deg,rgba(255,255,255,.14),rgba(255,255,255,.04) 71%);box-shadow:0 12px 32px -14px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.25)}
 .night .seework{background:linear-gradient(171deg,rgba(255,255,255,.18),rgba(255,255,255,.06));border-color:rgba(255,255,255,.3)}
-.night .hdr,.night .name,.night .icard .tx img,.night .pill img:not(.keep){filter:invert(1) hue-rotate(180deg)}
+.night .hdr,.night .name,.night .now dt img,.night .pill img:not(.keep){filter:invert(1) hue-rotate(180deg)}
 .night .pol .card{background:#e9e5dc}
-.night .wcard .im,.night .icard .im{background:#2a2927}
+.night .stat{border-top-color:rgba(255,255,255,.2)}.night .now .rows{background:rgba(24,24,22,.72)}.night .now .row+.row{border-top-color:rgba(255,255,255,.12)}
+.night .foot nav a{color:#f4f4f1}.night .foot .cta1{background:#f4f4f1;color:#121212}.night .foot h2 .hw{background:var(--yellow);border-radius:8px}
 .night .qcard .av{background:#2a2927}
 
 /* ---------- reduced motion: everything already drawn ---------- */
@@ -283,14 +312,14 @@ section,.sec{position:absolute;left:0;width:1440px;z-index:2}
   .bg.dots{position:fixed;inset:0;z-index:-2}
   .bg.grain{position:fixed;inset:0;z-index:-1}
   .bg.band{display:none}
-  .s-band,.s-journey,.foot{background:#f3f0e9 url(assets/paper-grid.jpg) 0 0/360px auto repeat}
-  .s-band::before,.s-band::after,.s-journey::before,.s-journey::after,.foot::before{content:"";position:absolute;left:0;right:0;height:56px;z-index:1;pointer-events:none;
+  .s-band,.s-journey{background:#f3f0e9 url(assets/paper-grid.jpg) 0 0/360px auto repeat}
+  .s-band::before,.s-band::after,.s-journey::before,.s-journey::after{content:"";position:absolute;left:0;right:0;height:56px;z-index:1;pointer-events:none;
     background:url(assets/torn-top.png) 0 0/468px auto repeat-x,url(assets/torn-top.png) 234px 3px/468px auto repeat-x;
     filter:drop-shadow(0 -3px 2px rgba(60,45,25,.10)) drop-shadow(0 -8px 12px rgba(60,45,25,.10))}
-  .s-band::before,.s-journey::before,.foot::before{top:-28px}
+  .s-band::before,.s-journey::before{top:-28px}
   .s-band::after,.s-journey::after{bottom:-28px;transform:scaleY(-1)}
-  .night .s-band,.night .s-journey,.night .foot{background:#1b1a18}
-  .night .s-band::before,.night .s-band::after,.night .s-journey::before,.night .s-journey::after,.night .foot::before{filter:invert(.92) hue-rotate(180deg) brightness(.9)}
+  .night .s-band,.night .s-journey{background:#1b1a18}
+  .night .s-band::before,.night .s-band::after,.night .s-journey::before,.night .s-journey::after{filter:invert(.92) hue-rotate(180deg) brightness(.9)}
 
   .s-hero{display:flex;flex-direction:column;align-items:center;padding:92px 16px 36px;gap:16px}
   .ctrls{position:absolute!important;top:14px!important;right:12px;left:auto!important;transform:scale(.8);transform-origin:top right;gap:10px}
@@ -302,7 +331,7 @@ section,.sec{position:absolute;left:0;width:1440px;z-index:2}
   .ibox{width:100%;max-width:520px;height:auto;padding:16px 12px}
   .ibox .frame{left:0;top:0;width:100%;height:100%}
   .ibox .h1{left:-4px;top:-4px}.ibox .h2{left:auto;right:-4px;top:-4px}.ibox .h3{left:auto;right:-4px;top:auto;bottom:-4px}.ibox .h4{left:-4px;top:auto;bottom:-4px}
-  .ibox p{position:relative;left:0;top:0;width:auto;font-size:15px;line-height:1.5}
+  .ibox p{position:relative;left:0;right:0;top:0;translate:none;width:auto;font-size:15px;line-height:1.5}
   .ibox .hand{width:240px;height:18.7px;vertical-align:-5px}
   .ud{align-self:flex-end;height:60px;margin-top:-10px;transform:scale(.85);transform-origin:top right}
   .seework{flex:none}
@@ -312,17 +341,22 @@ section,.sec{position:absolute;left:0;width:1440px;z-index:2}
   .s-band{padding:96px 0 110px;display:flex;flex-direction:column;gap:22px}
   .m-line{height:auto}.m-line .grp span{font-size:38px;padding-right:38px}
   .m-apps,.m-chips{height:auto}
-  .stats{display:grid;grid-template-columns:1fr 1fr;gap:26px 10px;padding:12px 16px}
-  .stat{width:auto!important}
-  .stat b{font-size:42px;height:46px}
-  .icards{display:flex;flex-direction:column;align-items:center;gap:20px;padding:10px 16px 0}
-  .icard{width:100%;max-width:341px}
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:28px 16px;padding:18px 20px}
+  .stat{width:auto!important;padding-top:12px}
+  .stat b{font-size:42px}
+  .stat small{font-size:15px;margin-top:6px}
+  .now{width:auto;height:auto;margin:14px 16px 0;padding:10px;gap:10px;grid-template-columns:1fr;border-radius:22px}
+  .now .im{aspect-ratio:16/10}
+  .now .rows{padding:4px 18px}
+  .now .row{grid-template-columns:1fr;gap:10px;padding:20px 0}
+  .now dt img{height:28px}
+  .now dd{font-size:16px}
 
   .s-work{padding:56px 16px 40px;display:flex;flex-direction:column;align-items:center;gap:20px}
   .hdr{width:min(407px,86vw);height:auto}
-  .wcard{width:100%;max-width:413px;height:auto;padding:14px 14px 22px}
-  .wcard .im{width:100%;height:auto;aspect-ratio:365/369}
-  .wcard h3{font-size:26px;width:auto}.wcard p{width:auto;line-height:1.3}
+  .wcard,.wcard.wide{width:100%;max-width:440px;height:auto;padding:10px 10px 22px;border-radius:22px}
+  .wcard .im,.wcard.wide .im{height:auto;aspect-ratio:1/1}.wcard.wide .im{aspect-ratio:16/10}
+  .tc{padding:18px 18px 14px}.tc small{font-size:15px}.tc b{font-size:clamp(56px,18.5vw,82px)}.tc.abe b{font-size:clamp(36px,11.6vw,52px)}
 
   .s-journey{padding:110px 16px 120px;display:flex;flex-direction:column;gap:14px}
   .s-journey .hdr{align-self:center;width:min(510px,90vw);margin-bottom:12px}
@@ -335,7 +369,8 @@ section,.sec{position:absolute;left:0;width:1440px;z-index:2}
   .s-say .hdr{width:min(478px,88vw)}
   .lead2{padding:0 20px;width:auto!important}
   .m-say{height:360px}
-  .foot{position:relative;padding:110px 16px 120px;height:auto!important}
+  .foot{position:relative;padding:84px 20px 130px;height:auto!important}
+  .foot h2{font-size:42px}.foot .ask{font-size:17px}.foot .cta1{margin:26px 0 44px}
   .foot nav{gap:18px}
 }
 </style>
@@ -347,7 +382,6 @@ section,.sec{position:absolute;left:0;width:1440px;z-index:2}
   <div class="bg dots"></div>
   <div class="bg band band1" style="top:719px;height:1174px"><div class="grid"></div></div>
   <div class="bg band band2" style="top:3177px;height:1174px"><div class="grid"></div></div>
-  <div class="bg band band3 open" style="top:4351px;bottom:0"><div class="grid"></div></div>
   <div class="bg grain" aria-hidden="true"></div>
 
   <svg id="route" class="a" viewBox="0 0 3815.3 4137.16" aria-hidden="true"><path d="M662.784 410.442C662.784 410.442 673.284 156.942 861.284 226.942C1049.28 296.942 1881.01 760.216 2175.78 624.942C2394.78 524.442 2249.87 412.429 2311.28 218.942C2404.28 -74.058 3357.02 -72.4599 3485.28 362.442C3601.78 757.442 3990.84 1030.75 3686.28 1376.94C3430.28 1667.94 3277.78 1756.94 3113.28 1573.94C3010.88 1460.02 2811.78 1408.44 2603.28 1445.44C2394.78 1482.44 2102.78 1570.94 1848.28 1596.44C1593.78 1621.94 1541.78 1604.44 1310.78 1537.94C1079.78 1471.44 890.784 1319.940 719.784 1360.94C548.784 1401.94 891.784 1792.44 838.284 1838.44C784.784 1884.44 615.784 1755.44 596.784 2019.94C452.384 2421.94 399.784 2362.44 935.784 2333.94C935.784 2333.94 1481.94 2437.48 1783.28 2410.44C2219.15 2371.34 2647.78 1875.94 3050.28 1975.94C3452.78 2075.94 3516.58 2164.94 3572.78 2379.94C3640.59 2639.33 3344.84 2900.97 3100.78 3011.94C2715.93 3186.93 2231.47 2813.6 1809.78 2783.44C1267.43 2744.65 655.784 3189.94 170.284 3111.44C-289.716 3369.04 382.117 3602.78 763.784 3587.94C763.784 3587.94 1081.79 3305.55 1393.78 3423.94C1700.78 3540.44 1588.28 3696.44 2006.28 4058.44C2424.28 4420.44 3710.28 3121.94 3710.28 3121.94"/></svg>
@@ -390,7 +424,7 @@ section,.sec{position:absolute;left:0;width:1440px;z-index:2}
 
     <div class="a ibox">
       <div class="frame"></div><span class="h h1"></span><span class="h h2"></span><span class="h h3"></span><span class="h h4"></span>
-      <p id="intro">I grew up in a <mark>small town</mark>, watching how people <mark>move</mark> through markets and shops without really <mark>noticing</mark> them. Bachelor's in <mark>Product design</mark> taught me how things are built. A year at Industry taught me how they're used. Now, in my master’s, I design stores, fixtures and brands for one simple goal: <img class="hand" src="assets/hand/intro-hand.svg" alt="to make people stop and notice">.</p>
+      <p id="intro">I grew up in a <mark>small town</mark>, watching how people <mark>move</mark> through markets and shops without really <mark>noticing</mark> them. A bachelor’s in <mark>product design</mark> taught me how things are built. A year in industry taught me how they’re used. Now, in my master’s, I design stores, fixtures and brands for one simple goal: <img class="hand" src="assets/hand/intro-hand.svg" alt="to make people stop and notice">.</p>
     </div>
 
     <div class="a ud hi" data-drag style="transition-delay:3s"><div class="hov"><div class="cur"><img src="assets/cursor.svg" alt=""></div><div class="tag">Udotdesign</div></div></div>
@@ -399,8 +433,8 @@ section,.sec{position:absolute;left:0;width:1440px;z-index:2}
 
   <!-- 2. about band -->
   <section class="s-band" id="skills" style="top:719px;height:1174px" aria-label="About">
-    <div class="mq m-line" style="top:120px;--dur:46s" aria-label="Ideas are everywhere. Making people notice them is the design."><div class="trk"><div class="grp" aria-hidden="true"><span>Ideas are everywhere. Making people notice them is the design.</span></div></div></div>
-    <div class="mq m-apps ltr" style="top:246px;--dur:34s" aria-label="Tools I use"><div class="trk"><div class="grp">
+    <div class="mq m-line" style="top:112px;--dur:46s" aria-label="Ideas are everywhere. Making people notice them is the design."><div class="trk"><div class="grp" aria-hidden="true"><span>Ideas are everywhere. Making people notice them is the design.</span></div></div></div>
+    <div class="mq m-apps ltr" style="top:220px;--dur:34s" aria-label="Tools I use"><div class="trk"><div class="grp">
       <div class="app g lift"><img src="assets/a1.png" alt="AutoCAD"></div>
       <div class="app g lift"><img src="assets/a2.png" alt="Premiere Pro"></div>
       <div class="app g lift"><img src="assets/a3.png" alt="Unity"></div>
@@ -417,58 +451,52 @@ section,.sec{position:absolute;left:0;width:1440px;z-index:2}
       <div class="app g lift"><img src="assets/a14.png" alt="ChatGPT" style="height:55px"></div>
       <div class="app g lift"><img src="assets/a15.png" alt="After Effects"></div>
     </div></div></div>
-    <div class="mq m-chips" style="top:393px;--dur:38s" aria-label="What I do"><div class="trk"><div class="grp">
-      <span class="chip g lift">Visual design</span><span class="chip g lift">Space design</span><span class="chip g lift">Retail design</span><span class="chip g lift">Fixture design</span><span class="chip g lift">Design Systems</span><span class="chip g lift">Fixture design</span><span class="chip g lift">Product design</span><span class="chip g lift">Brand strategy</span><span class="chip g lift">Content strategy</span><span class="chip g lift">Experience design</span>
+    <div class="mq m-chips" style="top:331px;--dur:38s" aria-label="What I do"><div class="trk"><div class="grp">
+      <span class="chip g lift">Visual design</span><span class="chip g lift">Space design</span><span class="chip g lift">Retail design</span><span class="chip g lift">Fixture design</span><span class="chip g lift">Design systems</span><span class="chip g lift">Brand identity</span><span class="chip g lift">Product design</span><span class="chip g lift">Brand strategy</span><span class="chip g lift">Content strategy</span><span class="chip g lift">Experience design</span>
     </div></div></div>
 
     <div class="stats">
-      <div class="a stat pop" data-when="view" style="left:27.5px;top:506px;width:305px"><b data-to="5" data-suf="+">5+</b><small>BRANDS I’VE WORKED WITH</small></div>
-      <div class="a stat pop" data-when="view" style="left:387.5px;top:506px;width:305px"><b data-to="1.5" data-dec="1" data-suf=" Cr.+">1.5 Cr.+</b><small>PROJECTS HANDELED VALUE</small></div>
-      <div class="a stat pop" data-when="view" style="left:747.5px;top:506px;width:305px"><b data-to="8" data-suf="+">8+</b><small>FREELANCE PROJECTS</small></div>
-      <div class="a stat pop" data-when="view" style="left:1107.5px;top:506px;width:305px"><b data-to="4" data-suf="+">4+</b><small style="margin-top:2px">TOTAL WORK EXPERIENCE</small></div>
+      <div class="a stat pop" data-when="view" style="left:68.5px;top:440px;width:301.75px"><b data-to="5" data-suf="+">5+</b><small>Brands I’ve worked with</small></div>
+      <div class="a stat pop" data-when="view" style="left:402.25px;top:440px;width:301.75px"><b data-to="1.5" data-dec="1" data-suf=" Cr.+">1.5 Cr.+</b><small>Project value handled</small></div>
+      <div class="a stat pop" data-when="view" style="left:736px;top:440px;width:301.75px"><b data-to="8" data-suf="+">8+</b><small>Freelance projects</small></div>
+      <div class="a stat pop" data-when="view" style="left:1069.75px;top:440px;width:301.75px"><b data-to="4" data-suf="+">4+</b><small>Years of work experience</small></div>
     </div>
 
-    <div class="icards">
-      <div class="a icard g pop seq" data-after="stats" style="left:80px;top:658px">
-        <div class="im" style="top:30px"><img src="assets/photo-nid.jpg" alt="Utkarsh at the NID Bangalore sign"></div>
-        <div class="tx" style="left:34px;top:192px;width:273px;gap:16px"><img src="assets/hand/t-rightnow.svg" alt="Right now" width="200" height="40"><p>M.des in Retail Design at NID Bangalore, heading into my Graduation Project.</p></div>
-      </div>
-      <div class="a icard g pop seq" data-after="stats" style="left:550px;top:658px">
-        <div class="im"></div>
-        <div class="tx" style="left:38px;top:191px;width:266px;gap:22px"><img src="assets/hand/t-before.svg" alt="Before that" width="227" height="34"><p>B.Des in Product Design at UPID Noida, then a year at INRADA O.G.R.S Chennai.</p></div>
-      </div>
-      <div class="a icard g pop seq" data-after="stats" style="left:1020px;top:658px">
-        <div class="im"></div>
-        <div class="tx" style="left:34px;top:190px;width:274px;gap:10px"><img src="assets/hand/t-side.svg" alt="On the side" width="225" height="34"><p>U.design, my freelance brand and content Strategy, Brand Identity for suto katha and Anucriti, my t-shirt graphics label.</p></div>
-      </div>
+    <div class="a now g pop" data-when="view" style="left:68.5px;top:612px">
+      <div class="im"><img src="assets/photo-nid.jpg" alt="Utkarsh at the NID Bangalore sign"></div>
+      <dl class="rows">
+        <div class="row"><dt><img src="assets/hand/t-rightnow.svg" alt="Right now" width="200" height="40"></dt><dd>M.Des in Retail Design at NID Bangalore, heading into my graduation project.</dd></div>
+        <div class="row"><dt><img src="assets/hand/t-before.svg" alt="Before that" width="227" height="34"></dt><dd>B.Des in Product Design at UPID, Noida, then a year at INRADA O.G.R.S, Chennai.</dd></div>
+        <div class="row"><dt><img src="assets/hand/t-side.svg" alt="On the side" width="225" height="34"></dt><dd>U.design, my freelance practice: brand identity for Suto Katha, content strategy for Anucriti, and my t-shirt graphics label.</dd></div>
+      </dl>
     </div>
   </section>
 
   <!-- 3. selected work -->
   <section class="s-work" id="projects" style="top:1893px;height:1284px" aria-label="Selected work">
     <h2 class="a pop" data-when="view" style="left:516.5px;top:43px;margin:0"><img class="hdr" src="assets/hand/h-work.svg" alt="Selected Work." width="407" height="57"></h2>
-    <a data-shutter href="projects/arvr-game-design.html" class="a wcard g lift pop seq" data-step="0" style="left:68.5px;top:184px"><div class="im"><img src="images/projects/tracker-hunt/card.webp" width="730" height="738" decoding="async" alt="Tracker Hunt game screens on two phones"></div><h3>AR/VR Game Design</h3><p>An AR/VR game concept for DuckDuckGo, the privacy browser extension.</p></a>
-    <a data-shutter href="projects/suto-katha-branding.html" class="a wcard g lift pop seq" data-step="1" style="left:513.5px;top:184px"><div class="im"><img src="projects/suto-katha/card.jpg" width="730" height="738" decoding="async" alt="Suto Katha logo over a hand-stitched kantha"></div><h3>Branding</h3><p>Suto Katha is a brand for a women’s livelihood centre in Katakhalli, run by Swapnopuron Society.</p></a>
-    <a data-shutter href="projects/paws.html" class="a wcard g lift pop seq" data-step="2" style="left:958.5px;top:184px"><div class="im"><img src="images/projects/paws/card.webp" width="730" height="738" decoding="async" alt="PAWS app home screen: Seen an animal in trouble?"></div><h3>PAWS (UI/UX)</h3><p>PAWS is a pet adoption and rescue app for people who see an animal in trouble and want to report it.</p></a>
-    <a data-shutter href="projects/anucriti-store-design.html" class="a wcard g lift pop seq" data-step="0" style="left:291px;top:714px"><div class="im"></div><h3>Anucriti Store Design</h3><p>Anucriti is a Bangalore store for bold, handcrafted ethnic wear.</p></a>
-    <a data-shutter href="projects/ab-engineering-rebranding.html" class="a wcard g lift pop seq" data-step="1" style="left:736px;top:714px"><div class="im"></div><h3>AB Eng. Rebranding</h3><p>Rebranding AB Engineering’s existing logo and visual language for the future.</p></a>
+    <a data-shutter href="projects/arvr-game-design.html" class="a wcard g lift pop seq" data-step="0" style="left:68.5px;top:176px"><div class="im"><img src="images/projects/tracker-hunt/card.webp" width="730" height="738" loading="lazy" decoding="async" alt="Tracker Hunt game screens on two phones"></div><div class="tl"><h3>Tracker Hunt</h3><span>AR/VR game</span></div><p>An AR game concept for DuckDuckGo, the privacy browser extension.</p></a>
+    <a data-shutter href="projects/suto-katha-branding.html" class="a wcard g lift pop seq" data-step="1" style="left:513.5px;top:176px"><div class="im"><img src="projects/suto-katha/card.jpg" width="730" height="738" loading="lazy" decoding="async" alt="Suto Katha logo over a hand-stitched kantha"></div><div class="tl"><h3>Suto Katha</h3><span>Branding</span></div><p>A brand for a women’s livelihood centre in Katakhalli, run by Swapnopuron Society.</p></a>
+    <a data-shutter href="projects/paws.html" class="a wcard g lift pop seq" data-step="2" style="left:958.5px;top:176px"><div class="im"><img src="images/projects/paws/card.webp" width="730" height="738" loading="lazy" decoding="async" alt="PAWS app home screen: Seen an animal in trouble?"></div><div class="tl"><h3>PAWS</h3><span>UI/UX</span></div><p>A rescue and adoption app for people who see an animal in trouble and want to report it.</p></a>
+    <a data-shutter href="projects/anucriti-store-design.html" class="a wcard wide g lift pop seq" data-step="0" style="left:68.5px;top:708px"><div class="im"><div class="tc anu" aria-hidden="true"><small>Bangalore</small><b>Anucriti</b></div></div><div class="tl"><h3>Store design</h3><span>In progress</span></div><p>Anucriti is a Bangalore store for bold, handcrafted ethnic wear.</p></a>
+    <a data-shutter href="projects/ab-engineering-rebranding.html" class="a wcard wide g lift pop seq" data-step="1" style="left:736px;top:708px"><div class="im"><div class="tc abe" aria-hidden="true"><small>Chennai</small><b>AB Engineering</b></div></div><div class="tl"><h3>Rebranding</h3><span>In progress</span></div><p>A new logo and visual language for AB Engineering’s future.</p></a>
   </section>
 
   <!-- 4. journey -->
   <section class="s-journey" id="journey" style="top:3177px;height:1174px" aria-label="The journey so far">
     <h2 class="a pop" data-when="view" style="left:465px;top:90px;margin:0"><img class="hdr" src="assets/hand/h-journey.svg" alt="The journey so far..." width="510" height="58"></h2>
-    <div class="a pill g pop seq" style="left:157px;top:181px;width:308px;height:80px"><b>From Orai, Uttar Pradesh</b><span>A young boy full of dreams.</span></div>
-    <div class="a pill flip g pop seq" style="left:72px;top:344px;width:308px;height:80px"><b>UPID, Noida</b><span>B.Des in Product Design</span></div>
-    <div class="a pill g pop seq" style="left:445px;top:293px;width:308px;height:80px;padding-left:20px"><img class="keep" src="assets/hand/sq1.svg" alt="Side Quest 1"><span>Visual identity for own brand Clothique</span></div>
-    <div class="a pill g pop seq" style="left:561px;top:424px;width:308px;height:80px;padding-left:10px"><b>INRADA O.G.R.S, Chennai</b><span>Visual and space design</span></div>
-    <div class="a pill flip g pop seq" style="left:271px;top:568px;width:308px;height:80px;padding-right:16px"><img class="keep" src="assets/hand/sq2.svg" alt="Side Quest 2"><span>AB engineering logo and Visual Identity</span></div>
-    <div class="a pill g pop seq" style="left:713px;top:602px;width:345px;height:80px;padding-left:10px"><b>National institute of design</b><span>Masters in Design for retail Experience</span></div>
-    <div class="a pill flip g pop seq" style="left:436px;top:792px;width:345px;height:80px"><img class="keep" src="assets/hand/sq3.svg" alt="Side Quest 3"><span>Work with NGO<br>and design visual Identity</span></div>
-    <div class="a pill g pop seq" style="left:873px;top:804px;width:345px;height:80px"><img class="keep" src="assets/hand/sq4.svg" alt="Side Quest 4"><span>Store Design for Brand “Anucriti”</span></div>
-    <div class="a pill next g pop seq" style="left:1229px;top:876px;width:163px;height:159px"><b>Next ??</b><span>Looking for an opportunity</span></div>
+    <div class="a pill g pop seq" style="left:157px;top:181px;width:340px;height:80px"><b>From Orai, Uttar Pradesh</b><span>A young boy full of dreams.</span></div>
+    <div class="a pill flip g pop seq" style="left:68.5px;top:344px;width:311.5px;height:80px"><b>UPID, Noida</b><span>B.Des in Product Design</span></div>
+    <div class="a pill g pop seq" style="left:445px;top:293px;width:340px;height:80px"><img class="keep" src="assets/hand/sq1.svg" alt="Side Quest 1"><span>Visual identity for my brand, Clothique</span></div>
+    <div class="a pill g pop seq" style="left:561px;top:424px;width:340px;height:80px"><b>INRADA O.G.R.S, Chennai</b><span>Visual and space design</span></div>
+    <div class="a pill flip g pop seq" style="left:239px;top:568px;width:340px;height:80px"><img class="keep" src="assets/hand/sq2.svg" alt="Side Quest 2"><span>AB Engineering logo and visual identity</span></div>
+    <div class="a pill g pop seq" style="left:713px;top:602px;width:390px;height:80px"><b>National Institute of Design</b><span>M.Des in Design for Retail Experience</span></div>
+    <div class="a pill flip g pop seq" style="left:441px;top:792px;width:340px;height:80px"><img class="keep" src="assets/hand/sq3.svg" alt="Side Quest 3"><span>Visual identity for an NGO, Suto Katha</span></div>
+    <div class="a pill g pop seq" style="left:873px;top:804px;width:330px;height:80px"><img class="keep" src="assets/hand/sq4.svg" alt="Side Quest 4"><span>Store design for the brand Anucriti</span></div>
+    <div class="a pill next g pop seq" style="left:1229px;top:876px;width:163px;height:159px"><b>Next?</b><span>Looking for an opportunity</span></div>
   </section>
 
-  <!-- 5. what people say: parked until real client quotes arrive (move it back out of the template and restore the footer, band3 and stage heights +842px) -->
+  <!-- 5. what people say: parked until real client quotes arrive (move it back out of the template and restore the footer and stage heights +842px) -->
   <template id="say-later">
   <section class="s-say" id="say" style="top:4351px;height:842px" aria-label="What people say">
     <h2 class="a pop" data-when="view" style="left:507px;top:54px;margin:0"><img class="hdr" src="assets/hand/h-say.svg" alt="What people say." width="478" height="74"></h2>
@@ -484,6 +512,9 @@ section,.sec{position:absolute;left:0;width:1440px;z-index:2}
 
   <!-- end -->
   <footer class="sec foot" id="contact">
+    <h2>Let’s make people <span class="hw"><img src="assets/hand/stop.svg" alt="stop."></span></h2>
+    <p class="ask">I’m looking for a graduation project in retail, space or brand design, and I take on freelance work.</p>
+    <a class="cta1" href="https://www.linkedin.com/in/utkarsh-dwivedi-88906b31a" target="_blank" rel="noopener">Message me on LinkedIn ↗</a>
     <nav aria-label="Elsewhere"><a href="https://www.linkedin.com/in/utkarsh-dwivedi-88906b31a" target="_blank" rel="noopener" aria-label="LinkedIn"><span class="tile"><svg viewBox="0 0 96 96" aria-hidden="true"><rect width="96" height="96" fill="#0A66C2"/><rect x="22" y="38" width="11" height="36" fill="#fff"/><circle cx="27.5" cy="26" r="6.5" fill="#fff"/><path d="M42 38h10.5v5c1.8-3.2 5.6-6 11.3-6 10 0 12.2 6.4 12.2 15V74H65V55c0-4.6-.6-8.6-5.7-8.6-5.2 0-6.3 3.7-6.3 8.4V74H42z" fill="#fff"/></svg></span><b>LinkedIn</b></a><a href="https://www.behance.net/utkarshdwivedi4" target="_blank" rel="noopener" aria-label="Behance"><span class="tile"><svg viewBox="0 0 96 96" aria-hidden="true"><rect width="96" height="96" fill="#1769FF"/><path d="M16 30h16.5c6.4 0 10.3 3.2 10.3 8.6 0 3.3-1.6 5.6-4.4 6.8 3.9 1.1 6 4.1 6 8.2 0 6.1-4.7 9.6-11.6 9.6H16zm8.4 13.3h7.1c2.6 0 4-1.2 4-3.4s-1.4-3.3-4-3.3h-7.1zm0 13.4h7.7c3 0 4.6-1.3 4.6-3.7 0-2.5-1.6-3.8-4.6-3.8h-7.7z" fill="#fff"/><path d="M56 34h17v4.4H56z" fill="#fff"/><path d="M64.6 41.6c7.4 0 11.8 5.1 11.4 13.3H59.3c.3 3.6 2.4 5.6 5.7 5.6 2.4 0 4-1 4.7-2.7h6c-1.3 5.2-5.6 8.2-10.9 8.2-7.2 0-11.8-4.9-11.8-12.2 0-7.2 4.7-12.2 11.6-12.2zm5.2 9.2c-.4-3.1-2.3-4.8-5.2-4.8s-4.8 1.8-5.2 4.8z" fill="#fff"/></svg></span><b>Behance</b></a><a href="https://www.instagram.com/udotdesign/" target="_blank" rel="noopener" aria-label="Instagram"><span class="tile"><svg viewBox="0 0 96 96" aria-hidden="true"><defs><radialGradient id="igg" cx="30%" cy="107%" r="150%"><stop offset="0" stop-color="#FDF497"/><stop offset=".05" stop-color="#FDF497"/><stop offset=".45" stop-color="#FD5949"/><stop offset=".6" stop-color="#D6249F"/><stop offset=".9" stop-color="#285AEB"/></radialGradient></defs><rect width="96" height="96" fill="url(#igg)"/><rect x="22" y="22" width="52" height="52" rx="15" fill="none" stroke="#fff" stroke-width="6"/><circle cx="48" cy="48" r="12.5" fill="none" stroke="#fff" stroke-width="6"/><circle cx="63.5" cy="32.5" r="3.6" fill="#fff"/></svg></span><b>Instagram</b></a><a href="resume/Utkarsh_Dwivedi_Resume.pdf" target="_blank" rel="noopener" aria-label="Résumé"><span class="tile"><svg viewBox="0 0 96 96" aria-hidden="true"><defs><linearGradient id="rsg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6f7fb"/><stop offset="1" stop-color="#dfe4ef"/></linearGradient></defs><rect width="96" height="96" fill="url(#rsg)"/><path d="M30 16h26l14 14v50H30z" fill="#fff" stroke="#c9cfdb" stroke-width="1.5"/><path d="M56 16v14h14" fill="#eef1f7" stroke="#c9cfdb" stroke-width="1.5"/><rect x="36" y="38" width="18" height="3.5" rx="1.7" fill="#121212"/><rect x="36" y="46" width="28" height="2.6" rx="1.3" fill="#b9c0cd"/><rect x="36" y="52" width="24" height="2.6" rx="1.3" fill="#b9c0cd"/><rect x="36" y="58" width="27" height="2.6" rx="1.3" fill="#b9c0cd"/><rect x="36" y="64" width="18" height="2.6" rx="1.3" fill="#b9c0cd"/><text x="50" y="76" text-anchor="middle" font-size="8" font-weight="700" fill="#fb4616" font-family="Helvetica Neue,Arial,sans-serif">RÉSUMÉ</text></svg></span><b>Résumé</b></a></nav>
     <small>© 2026 Utkarsh Dwivedi · u.design</small>
   </footer>
@@ -574,7 +605,7 @@ function count(el,b){
   const to=+b.dataset.to,dec=+(b.dataset.dec||0),suf=b.dataset.suf||'';
   if(reduce){b.textContent=to.toFixed(dec)+suf;return}
   /* each number waits for its card to settle, then climbs one step at a time over about five seconds */
-  const lag=parseFloat(el.style.getPropertyValue('--dl'))||0,t0=performance.now()+500+lag*1000,D=3450;
+  const lag=parseFloat(el.style.getPropertyValue('--dl'))||0,t0=performance.now()+500+lag*1000,D=1900;
   statsDone=Math.max(statsDone,t0+D+400);setTimeout(kick,t0+D+450-performance.now());
   b.textContent=(0).toFixed(dec)+suf;setTimeout(()=>el.classList.add('flick'),t0-performance.now());
   (function f(t){const k=Math.max(0,Math.min(1,(t-t0)/D)),e=.5-Math.cos(Math.PI*k)/2;b.textContent=(to*e).toFixed(dec)+suf;if(k<1)requestAnimationFrame(f)})(t0);
